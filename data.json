@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T22:34:09.428614+09:00",
+  "updated_at": "2026-12-14T23:23:50.251626+09:00",
   "projects": [
     {
       "id": "apt-2026000547-2026000547",
@@ -264,13 +264,13 @@
       "discovery": {
         "stage": "stage1_discovery",
         "isSpecialSupply": false,
-        "phase": "upcoming",
-        "daysToDeadline": 4,
-        "deadlineSoon": false,
-        "startSoon": true,
-        "daysToStart": 1,
-        "priority": "ordinary_notice",
-        "label": "접수 시작 임박",
+        "phase": "accepting_or_ending",
+        "daysToDeadline": 3,
+        "deadlineSoon": true,
+        "startSoon": false,
+        "daysToStart": 0,
+        "priority": "deadline",
+        "label": "접수 마감 임박",
         "eligibilityVerified": false,
         "reason": "기회 포착은 모집공고와 일정에만 근거합니다. 자격·수익 판단과는 별개입니다."
       },
@@ -342,7 +342,7 @@
       },
       "reviewV20": {
         "version": "v20-evidence-readiness",
-        "reviewScore": 6,
+        "reviewScore": 10,
         "priceSignal": "watch",
         "evidenceLevel": "missing",
         "evidenceReason": "검증할 거래가 부족합니다. 신규 택지·단지 주소·실거래 공개 시점 확인 필요.",
@@ -352,8 +352,8 @@
         "priceAvailable": true,
         "minTypePriceEok": 8.835,
         "maxTypePriceEok": 11.734,
-        "deadlineSoon": false,
-        "startSoon": true,
+        "deadlineSoon": true,
+        "startSoon": false,
         "special": false,
         "eligibilityStatus": "requires_official_notice_review",
         "requiredEvidence": [
@@ -544,7 +544,7 @@
         "leadCount": 0,
         "comparisonCount": 0,
         "comparableTypes": 0,
-        "generatedAt": "2026-12-13",
+        "generatedAt": "2026-12-14",
         "note": "공식 매매 신고 거래 관측과 분양·입주권, 보도 가격을 구분한 사전 탐색 자료. 실제 현재 시세 및 수익 확정 아님."
       }
     },
@@ -1408,13 +1408,13 @@
       "discovery": {
         "stage": "stage1_discovery",
         "isSpecialSupply": false,
-        "phase": "upcoming",
-        "daysToDeadline": 2,
-        "deadlineSoon": false,
-        "startSoon": true,
-        "daysToStart": 1,
-        "priority": "ordinary_notice",
-        "label": "접수 시작 임박",
+        "phase": "accepting_or_ending",
+        "daysToDeadline": 1,
+        "deadlineSoon": true,
+        "startSoon": false,
+        "daysToStart": 0,
+        "priority": "deadline",
+        "label": "접수 마감 임박",
         "eligibilityVerified": false,
         "reason": "기회 포착은 모집공고와 일정에만 근거합니다. 자격·수익 판단과는 별개입니다."
       },
@@ -1487,7 +1487,7 @@
       },
       "reviewV20": {
         "version": "v20-evidence-readiness",
-        "reviewScore": 6,
+        "reviewScore": 10,
         "priceSignal": "watch",
         "evidenceLevel": "missing",
         "evidenceReason": "검증할 거래가 부족합니다. 신규 택지·단지 주소·실거래 공개 시점 확인 필요.",
@@ -1497,8 +1497,8 @@
         "priceAvailable": true,
         "minTypePriceEok": 4.19,
         "maxTypePriceEok": 5.62,
-        "deadlineSoon": false,
-        "startSoon": true,
+        "deadlineSoon": true,
+        "startSoon": false,
         "special": false,
         "eligibilityStatus": "requires_official_notice_review",
         "requiredEvidence": [
@@ -4642,7 +4642,7 @@
         "leadCount": 11,
         "comparisonCount": 15,
         "comparableTypes": 4,
-        "generatedAt": "2026-12-13",
+        "generatedAt": "2026-12-14",
         "note": "공식 매매 신고 거래 관측과 분양·입주권, 보도 가격을 구분한 사전 탐색 자료. 실제 현재 시세 및 수익 확정 아님."
       }
     },
@@ -5449,13 +5449,13 @@
       "discovery": {
         "stage": "stage1_discovery",
         "isSpecialSupply": false,
-        "phase": "upcoming",
-        "daysToDeadline": 4,
-        "deadlineSoon": false,
-        "startSoon": true,
-        "daysToStart": 1,
-        "priority": "ordinary_notice",
-        "label": "접수 시작 임박",
+        "phase": "accepting_or_ending",
+        "daysToDeadline": 3,
+        "deadlineSoon": true,
+        "startSoon": false,
+        "daysToStart": 0,
+        "priority": "deadline",
+        "label": "접수 마감 임박",
         "eligibilityVerified": false,
         "reason": "기회 포착은 모집공고와 일정에만 근거합니다. 자격·수익 판단과는 별개입니다."
       },
@@ -5528,7 +5528,7 @@
       },
       "reviewV20": {
         "version": "v20-evidence-readiness",
-        "reviewScore": 6,
+        "reviewScore": 10,
         "priceSignal": "watch",
         "evidenceLevel": "missing",
         "evidenceReason": "검증할 거래가 부족합니다. 신규 택지·단지 주소·실거래 공개 시점 확인 필요.",
@@ -5538,8 +5538,8 @@
         "priceAvailable": true,
         "minTypePriceEok": 4.3,
         "maxTypePriceEok": 5.613,
-        "deadlineSoon": false,
-        "startSoon": true,
+        "deadlineSoon": true,
+        "startSoon": false,
         "special": false,
         "eligibilityStatus": "requires_official_notice_review",
         "requiredEvidence": [
@@ -8039,7 +8039,7 @@
         "leadCount": 3,
         "comparisonCount": 12,
         "comparableTypes": 3,
-        "generatedAt": "2026-12-13",
+        "generatedAt": "2026-12-14",
         "note": "공식 매매 신고 거래 관측과 분양·입주권, 보도 가격을 구분한 사전 탐색 자료. 실제 현재 시세 및 수익 확정 아님."
       }
     },
@@ -10000,13 +10000,13 @@
       "discovery": {
         "stage": "stage1_discovery",
         "isSpecialSupply": false,
-        "phase": "upcoming",
-        "daysToDeadline": 4,
-        "deadlineSoon": false,
-        "startSoon": true,
-        "daysToStart": 1,
-        "priority": "ordinary_notice",
-        "label": "접수 시작 임박",
+        "phase": "accepting_or_ending",
+        "daysToDeadline": 3,
+        "deadlineSoon": true,
+        "startSoon": false,
+        "daysToStart": 0,
+        "priority": "deadline",
+        "label": "접수 마감 임박",
         "eligibilityVerified": false,
         "reason": "기회 포착은 모집공고와 일정에만 근거합니다. 자격·수익 판단과는 별개입니다."
       },
@@ -10143,7 +10143,7 @@
       },
       "reviewV20": {
         "version": "v20-evidence-readiness",
-        "reviewScore": 10,
+        "reviewScore": 14,
         "priceSignal": "watch",
         "evidenceLevel": "distance_checked_apartment_sales",
         "evidenceReason": "위치 검증한 주변 아파트 매매 비교. 같은 단지 거래는 아닙니다.",
@@ -10153,8 +10153,8 @@
         "priceAvailable": true,
         "minTypePriceEok": 5.57,
         "maxTypePriceEok": 9.62,
-        "deadlineSoon": false,
-        "startSoon": true,
+        "deadlineSoon": true,
+        "startSoon": false,
         "special": false,
         "eligibilityStatus": "requires_official_notice_review",
         "requiredEvidence": [
@@ -10180,7 +10180,7 @@
             "gapPct": -83.2,
             "grade": 2,
             "date": "2026-11-27",
-            "ageDays": 16,
+            "ageDays": 17,
             "count": 42,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -10198,7 +10198,7 @@
             "gapPct": -22.5,
             "grade": 2,
             "date": "2026-12-03",
-            "ageDays": 10,
+            "ageDays": 11,
             "count": 33,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -10216,7 +10216,7 @@
             "gapPct": -11.5,
             "grade": 2,
             "date": "2026-10-22",
-            "ageDays": 52,
+            "ageDays": 53,
             "count": 18,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -10234,7 +10234,7 @@
             "gapPct": -31.5,
             "grade": 2,
             "date": "2026-11-12",
-            "ageDays": 31,
+            "ageDays": 32,
             "count": 16,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -10268,7 +10268,7 @@
           "gapPct": -83.2,
           "grade": 2,
           "date": "2026-11-27",
-          "ageDays": 16,
+          "ageDays": 17,
           "count": 42,
           "notes": [
             "위치·거래 표본·단지 차이 검토 필요"
@@ -12959,7 +12959,7 @@
         "leadCount": 1,
         "comparisonCount": 14,
         "comparableTypes": 4,
-        "generatedAt": "2026-12-13",
+        "generatedAt": "2026-12-14",
         "note": "공식 매매 신고 거래 관측과 분양·입주권, 보도 가격을 구분한 사전 탐색 자료. 실제 현재 시세 및 수익 확정 아님."
       }
     },
@@ -14964,13 +14964,13 @@
       "discovery": {
         "stage": "stage1_discovery",
         "isSpecialSupply": true,
-        "phase": "upcoming",
-        "daysToDeadline": 1,
-        "deadlineSoon": false,
-        "startSoon": true,
-        "daysToStart": 1,
-        "priority": "special_notice",
-        "label": "무순위·재공급 접수 예정",
+        "phase": "accepting_or_ending",
+        "daysToDeadline": 0,
+        "deadlineSoon": true,
+        "startSoon": false,
+        "daysToStart": 0,
+        "priority": "special_deadline",
+        "label": "무순위·재공급 마감 임박",
         "eligibilityVerified": false,
         "reason": "기회 포착은 모집공고와 일정에만 근거합니다. 자격·수익 판단과는 별개입니다."
       },
@@ -15106,7 +15106,7 @@
       },
       "reviewV20": {
         "version": "v20-evidence-readiness",
-        "reviewScore": 25,
+        "reviewScore": 29,
         "priceSignal": "special_supply",
         "evidenceLevel": "distance_checked_apartment_sales",
         "evidenceReason": "위치 검증한 주변 아파트 매매 비교. 같은 단지 거래는 아닙니다.",
@@ -15116,8 +15116,8 @@
         "priceAvailable": true,
         "minTypePriceEok": 5.773,
         "maxTypePriceEok": 8.521,
-        "deadlineSoon": false,
-        "startSoon": true,
+        "deadlineSoon": true,
+        "startSoon": false,
         "special": true,
         "eligibilityStatus": "requires_official_notice_review",
         "requiredEvidence": [
@@ -15143,7 +15143,7 @@
             "gapPct": -6.9,
             "grade": 2,
             "date": "2026-12-02",
-            "ageDays": 11,
+            "ageDays": 12,
             "count": 55,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -15161,7 +15161,7 @@
             "gapPct": 15.2,
             "grade": 2,
             "date": "2026-11-14",
-            "ageDays": 29,
+            "ageDays": 30,
             "count": 50,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -15179,7 +15179,7 @@
             "gapPct": 22.8,
             "grade": 2,
             "date": "2026-06-15",
-            "ageDays": 181,
+            "ageDays": 182,
             "count": 10,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요",
@@ -15214,7 +15214,7 @@
           "gapPct": -6.9,
           "grade": 2,
           "date": "2026-12-02",
-          "ageDays": 11,
+          "ageDays": 12,
           "count": 55,
           "notes": [
             "위치·거래 표본·단지 차이 검토 필요"
@@ -15232,7 +15232,7 @@
           "gapPct": 22.8,
           "grade": 2,
           "date": "2026-06-15",
-          "ageDays": 181,
+          "ageDays": 182,
           "count": 10,
           "notes": [
             "위치·거래 표본·단지 차이 검토 필요",
@@ -18580,7 +18580,7 @@
         "leadCount": 4,
         "comparisonCount": 16,
         "comparableTypes": 4,
-        "generatedAt": "2026-12-13",
+        "generatedAt": "2026-12-14",
         "note": "공식 매매 신고 거래 관측과 분양·입주권, 보도 가격을 구분한 사전 탐색 자료. 실제 현재 시세 및 수익 확정 아님."
       }
     },
@@ -21031,13 +21031,13 @@
       "discovery": {
         "stage": "stage1_discovery",
         "isSpecialSupply": true,
-        "phase": "upcoming",
-        "daysToDeadline": 1,
-        "deadlineSoon": false,
-        "startSoon": true,
-        "daysToStart": 1,
-        "priority": "special_notice",
-        "label": "무순위·재공급 접수 예정",
+        "phase": "accepting_or_ending",
+        "daysToDeadline": 0,
+        "deadlineSoon": true,
+        "startSoon": false,
+        "daysToStart": 0,
+        "priority": "special_deadline",
+        "label": "무순위·재공급 마감 임박",
         "eligibilityVerified": false,
         "reason": "기회 포착은 모집공고와 일정에만 근거합니다. 자격·수익 판단과는 별개입니다."
       },
@@ -21299,7 +21299,7 @@
       },
       "reviewV20": {
         "version": "v20-evidence-readiness",
-        "reviewScore": 21,
+        "reviewScore": 25,
         "priceSignal": "special_supply",
         "evidenceLevel": "missing",
         "evidenceReason": "검증할 거래가 부족합니다. 신규 택지·단지 주소·실거래 공개 시점 확인 필요.",
@@ -21309,8 +21309,8 @@
         "priceAvailable": true,
         "minTypePriceEok": 8.821,
         "maxTypePriceEok": 11.71,
-        "deadlineSoon": false,
-        "startSoon": true,
+        "deadlineSoon": true,
+        "startSoon": false,
         "special": true,
         "eligibilityStatus": "requires_official_notice_review",
         "requiredEvidence": [
@@ -21336,7 +21336,7 @@
             "gapPct": -20.8,
             "grade": 2,
             "date": "2026-11-24",
-            "ageDays": 19,
+            "ageDays": 20,
             "count": 102,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -21354,7 +21354,7 @@
             "gapPct": -22.3,
             "grade": 2,
             "date": "2026-11-24",
-            "ageDays": 19,
+            "ageDays": 20,
             "count": 87,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -21372,7 +21372,7 @@
             "gapPct": -22.9,
             "grade": 2,
             "date": "2026-11-24",
-            "ageDays": 19,
+            "ageDays": 20,
             "count": 87,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -21390,7 +21390,7 @@
             "gapPct": -25.3,
             "grade": 2,
             "date": "2026-11-24",
-            "ageDays": 19,
+            "ageDays": 20,
             "count": 87,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -21424,7 +21424,7 @@
           "gapPct": -20.8,
           "grade": 2,
           "date": "2026-11-24",
-          "ageDays": 19,
+          "ageDays": 20,
           "count": 102,
           "notes": [
             "위치·거래 표본·단지 차이 검토 필요"
@@ -25616,7 +25616,7 @@
         "leadCount": 0,
         "comparisonCount": 20,
         "comparableTypes": 5,
-        "generatedAt": "2026-12-13",
+        "generatedAt": "2026-12-14",
         "note": "공식 매매 신고 거래 관측과 분양·입주권, 보도 가격을 구분한 사전 탐색 자료. 실제 현재 시세 및 수익 확정 아님."
       }
     },
@@ -25759,13 +25759,13 @@
       "discovery": {
         "stage": "stage1_discovery",
         "isSpecialSupply": true,
-        "phase": "upcoming",
-        "daysToDeadline": 1,
-        "deadlineSoon": false,
-        "startSoon": true,
-        "daysToStart": 1,
-        "priority": "special_notice",
-        "label": "무순위·재공급 접수 예정",
+        "phase": "accepting_or_ending",
+        "daysToDeadline": 0,
+        "deadlineSoon": true,
+        "startSoon": false,
+        "daysToStart": 0,
+        "priority": "special_deadline",
+        "label": "무순위·재공급 마감 임박",
         "eligibilityVerified": false,
         "reason": "기회 포착은 모집공고와 일정에만 근거합니다. 자격·수익 판단과는 별개입니다."
       },
@@ -25840,7 +25840,7 @@
       },
       "reviewV20": {
         "version": "v20-evidence-readiness",
-        "reviewScore": 21,
+        "reviewScore": 25,
         "priceSignal": "special_supply",
         "evidenceLevel": "missing",
         "evidenceReason": "검증할 거래가 부족합니다. 신규 택지·단지 주소·실거래 공개 시점 확인 필요.",
@@ -25850,8 +25850,8 @@
         "priceAvailable": true,
         "minTypePriceEok": 6.676,
         "maxTypePriceEok": 6.676,
-        "deadlineSoon": false,
-        "startSoon": true,
+        "deadlineSoon": true,
+        "startSoon": false,
         "special": true,
         "eligibilityStatus": "requires_official_notice_review",
         "requiredEvidence": [
@@ -25947,7 +25947,7 @@
         "leadCount": 0,
         "comparisonCount": 0,
         "comparableTypes": 0,
-        "generatedAt": "2026-12-13",
+        "generatedAt": "2026-12-14",
         "note": "공식 매매 신고 거래 관측과 분양·입주권, 보도 가격을 구분한 사전 탐색 자료. 실제 현재 시세 및 수익 확정 아님."
       }
     },
@@ -28066,10 +28066,10 @@
         "stage": "stage1_discovery",
         "isSpecialSupply": false,
         "phase": "upcoming",
-        "daysToDeadline": 5,
+        "daysToDeadline": 4,
         "deadlineSoon": false,
         "startSoon": true,
-        "daysToStart": 2,
+        "daysToStart": 1,
         "priority": "ordinary_notice",
         "label": "접수 시작 임박",
         "eligibilityVerified": false,
@@ -28245,7 +28245,7 @@
             "gapPct": 2.3,
             "grade": 2,
             "date": "2026-12-06",
-            "ageDays": 7,
+            "ageDays": 8,
             "count": 114,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -28263,7 +28263,7 @@
             "gapPct": -1.3,
             "grade": 2,
             "date": "2026-11-30",
-            "ageDays": 13,
+            "ageDays": 14,
             "count": 78,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -28281,7 +28281,7 @@
             "gapPct": -1.4,
             "grade": 2,
             "date": "2026-11-30",
-            "ageDays": 13,
+            "ageDays": 14,
             "count": 78,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -28299,7 +28299,7 @@
             "gapPct": 5.9,
             "grade": 2,
             "date": "2026-12-01",
-            "ageDays": 12,
+            "ageDays": 13,
             "count": 44,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -28333,7 +28333,7 @@
           "gapPct": 2.3,
           "grade": 2,
           "date": "2026-12-06",
-          "ageDays": 7,
+          "ageDays": 8,
           "count": 114,
           "notes": [
             "위치·거래 표본·단지 차이 검토 필요"
@@ -31912,7 +31912,7 @@
         "leadCount": 3,
         "comparisonCount": 16,
         "comparableTypes": 4,
-        "generatedAt": "2026-12-13",
+        "generatedAt": "2026-12-14",
         "note": "공식 매매 신고 거래 관측과 분양·입주권, 보도 가격을 구분한 사전 탐색 자료. 실제 현재 시세 및 수익 확정 아님."
       }
     },
@@ -34034,10 +34034,10 @@
         "stage": "stage1_discovery",
         "isSpecialSupply": false,
         "phase": "upcoming",
-        "daysToDeadline": 5,
+        "daysToDeadline": 4,
         "deadlineSoon": false,
         "startSoon": true,
-        "daysToStart": 2,
+        "daysToStart": 1,
         "priority": "ordinary_notice",
         "label": "접수 시작 임박",
         "eligibilityVerified": false,
@@ -34213,7 +34213,7 @@
             "gapPct": -8.4,
             "grade": 2,
             "date": "2026-12-06",
-            "ageDays": 7,
+            "ageDays": 8,
             "count": 88,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -34231,7 +34231,7 @@
             "gapPct": -8.4,
             "grade": 2,
             "date": "2026-12-06",
-            "ageDays": 7,
+            "ageDays": 8,
             "count": 88,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -34249,7 +34249,7 @@
             "gapPct": -19.8,
             "grade": 2,
             "date": "2026-11-25",
-            "ageDays": 18,
+            "ageDays": 19,
             "count": 5,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -34267,7 +34267,7 @@
             "gapPct": -19.9,
             "grade": 2,
             "date": "2026-11-25",
-            "ageDays": 18,
+            "ageDays": 19,
             "count": 5,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -34301,7 +34301,7 @@
           "gapPct": -8.4,
           "grade": 2,
           "date": "2026-12-06",
-          "ageDays": 7,
+          "ageDays": 8,
           "count": 88,
           "notes": [
             "위치·거래 표본·단지 차이 검토 필요"
@@ -37901,7 +37901,7 @@
         "leadCount": 4,
         "comparisonCount": 16,
         "comparableTypes": 4,
-        "generatedAt": "2026-12-13",
+        "generatedAt": "2026-12-14",
         "note": "공식 매매 신고 거래 관측과 분양·입주권, 보도 가격을 구분한 사전 탐색 자료. 실제 현재 시세 및 수익 확정 아님."
       }
     },
@@ -38678,10 +38678,10 @@
         "stage": "stage1_discovery",
         "isSpecialSupply": true,
         "phase": "upcoming",
-        "daysToDeadline": 2,
+        "daysToDeadline": 1,
         "deadlineSoon": false,
         "startSoon": true,
-        "daysToStart": 2,
+        "daysToStart": 1,
         "priority": "special_notice",
         "label": "무순위·재공급 접수 예정",
         "eligibilityVerified": false,
@@ -40234,7 +40234,7 @@
         "leadCount": 0,
         "comparisonCount": 6,
         "comparableTypes": 2,
-        "generatedAt": "2026-12-13",
+        "generatedAt": "2026-12-14",
         "note": "공식 매매 신고 거래 관측과 분양·입주권, 보도 가격을 구분한 사전 탐색 자료. 실제 현재 시세 및 수익 확정 아님."
       }
     },
@@ -42721,10 +42721,10 @@
         "stage": "stage1_discovery",
         "isSpecialSupply": false,
         "phase": "upcoming",
-        "daysToDeadline": 11,
+        "daysToDeadline": 10,
         "deadlineSoon": false,
         "startSoon": false,
-        "daysToStart": 8,
+        "daysToStart": 7,
         "priority": "ordinary_notice",
         "label": "일반 공고 포착",
         "eligibilityVerified": false,
@@ -42851,179 +42851,29 @@
         "matchCount": 0
       },
       "noticeEvidence": {
-        "status": "auto_extracted_unreviewed",
-        "sourceUrl": "https://arc-thehue.com/pdf/notice_full.pdf?v=1",
-        "excerpts": [
-          {
-            "category": "resale",
-            "page": 1,
-            "text": "투기과열지구 / 청약과열지역 (2024.12.11. 이전부터 계속 거주) 수도권(경기도, 서울특별시, 인천광역시) 거주자 재당첨제한 전매제한 거주의무기간 분양가상한제 택지유형 3년 10년 없음 미적용 민간택지 (단, 소유권이전등기를 완료한 경우 소유권이전등기를 완료한 때까지) 일반공급 1순위 접수일 일반공급 2순위 구분 입주자모집공고일 특별공급 접수일 당첨자발표일 서류접수 계약체결",
-            "reviewed": false,
-            "extractionMethod": "automatic_pdf_text"
-          },
-          {
-            "category": "resale",
-            "page": 3,
-            "text": "단, 청약자격 및 순위 등은 입주자모집공고일 기준으로 산정) ※ 청약저축에서 종합저축으로 전환하는 경우, 입주자모집공고일 전일까지 전환개설 완료하여야 청약 신청이 가능하며, 전환개설한 날을 기준으로 산정 (단, 국민주택 청약 시 기존 청약통장가입일을 기준으로 산정) ■ 위장전입 및 불법 전매제한 등을 통한 부정한 당첨자는 「주택법」 제65조 및 「주민등록법」 제37조에 따라 처벌될 수 있습니다. 또한 2021.02.19. 시행된 「주택공급에 관한 규칙」 제56조에 따라 「주택법」 제64조제1항 및 제65조제1항을 위반하여 적발된 경우, 위반한 행위를 적발한 날부터 10년간 입주자로 선정될 수 없습니다. ■ 청약 시 신청자의 착오로 인한 잘못된 신청에 대해서는 수정 접수가 불가하며, 이에 대한 책임은 청약 신청자에게 있으므로 유의하시기 바랍니다. ■ 유의사항 및 제한사항 등 본인의 자격사항에 대해 청약자 본인이 직접 확인 후 청약하시어 부적격 당첨으로 인한 불이익을 당하는 일이 없도록 하여 주시기 바랍니다. ■ 「주택공급에 관한 규칙」 제57조제8항에 따",
-            "reviewed": false,
-            "extractionMethod": "automatic_pdf_text"
-          },
-          {
-            "category": "resale",
-            "page": 4,
-            "text": "카카오인증서 APT O ※ 단, APT 기관추천 특별공급 대상자 중 청약통장을 사용하지 않는 유형의 청약신청자는 공동인증서 및 금융인증서만 사용가능합니다. ■ 본 주택의 전매제한은 최초 당첨자발표일로부터 적용되며 기간은 아래와 같습니다. 구분 특별공급 및 일반공급 관계 법령 전매제한기간 소유권이전등기일까지(다만, 그 기간이 3년을 초과하는 경우 3년) 「주택법 시행령」 제73조제1항 별표 3 규정에 따름 ■ 전매금지 등의 사항은 입주자모집공고일 시점 관련 법규의 적용을 받으며, 향후 관련 법규 개정에 따라 변경될 수 있습니다. ■ 본 아파트가 소재한 경기도 성남시 중원구는 투기과열지구로서, 「부동산 거래신고 등에 관한 법률 시행령」 제3조 및 별표1, 동법 시행규칙 제2조에 따라 주택 거래계약(최초 공",
-            "reviewed": false,
-            "extractionMethod": "automatic_pdf_text"
-          },
-          {
-            "category": "resale",
-            "page": 4,
-            "text": "않는 유형의 청약신청자는 공동인증서 및 금융인증서만 사용가능합니다. ■ 본 주택의 전매제한은 최초 당첨자발표일로부터 적용되며 기간은 아래와 같습니다. 구분 특별공급 및 일반공급 관계 법령 전매제한기간 소유권이전등기일까지(다만, 그 기간이 3년을 초과하는 경우 3년) 「주택법 시행령」 제73조제1항 별표 3 규정에 따름 ■ 전매금지 등의 사항은 입주자모집공고일 시점 관련 법규의 적용을 받으며, 향후 관련 법규 개정에 따라 변경될 수 있습니다. ■ 본 아파트가 소재한 경기도 성남시 중원구는 투기과열지구로서, 「부동산 거래신고 등에 관한 법률 시행령」 제3조 및 별표1, 동법 시행규칙 제2조에 따라 주택 거래계약(최초 공급계약 및 분양권·입주권의 매매계약 포함)의 부동산 거래신고 시 「자금조달 및 입주계획서」와 자금조달계획을 증명하는 서류를 제출하여야 합니다. 해당 계획서에는 자금의 조달계획 및 지급 방식, 매수자 본인의 입주 여",
-            "reviewed": false,
-            "extractionMethod": "automatic_pdf_text"
-          },
-          {
-            "category": "occupancy",
-            "page": 1,
-            "text": "기과열지구 / 청약과열지역 (2024.12.11. 이전부터 계속 거주) 수도권(경기도, 서울특별시, 인천광역시) 거주자 재당첨제한 전매제한 거주의무기간 분양가상한제 택지유형 3년 10년 없음 미적용 민간택지 (단, 소유권이전등기를 완료한 경우 소유권이전등기를 완료한 때까지) 일반공급 1순위 접수일 일반공급 2순위 구분 입주자모집공고일 특별공급 접수일 당첨자발표일 서류접수 계약체결 해당지역 기타지역",
-            "reviewed": false,
-            "extractionMethod": "automatic_pdf_text"
-          },
-          {
-            "category": "occupancy",
-            "page": 1,
-            "text": "초 공급 이후 소유권을 이전하는 경 우 별도의 허가절차를 득해야 합니다. 당 사업지가 위치한 경기도 성남시는 토지거래허가구역으로, 거래 대상의 토지면적(대지지분)이 6㎡ 초과일 경우 토지거래허가 대상에 해당됩니다. 이에 따라 본 아파트의 전 주택형은 토지거래허가 대상으로 소유권 행사(전매, 매매, 의무거주기간, 주택처분 등)에 제한이 있으니 청약 및 계약 전 반드시 확인하시기 바랍니다. ※ 본 내용은 추후 정부 정책에 따라 변동될 수 있습니다. ■ 2024.10.01. 시행된 「주택공급에 관한 규칙」에 따라, 민간 사전청약 당첨자 및 그 세대원은 ‘24.10.01.부터 사전당첨자 지위를 유지한 상태에서 다른 주택에 청약할 수 있습니다. 다만, 사전당첨자 및 그 세대원이 다른 주택(APT, 불법행위재공급, 규제지역 무순위)에 청약하여 당첨된 경우 사전당첨자로서의 지위를 상실하여 사전청약 주택의 입주자로 선정될 수 없습니다. ■ 신청자격은 당첨자를 대상으로 전산조회, 제출서류 등을 통해 사업주체에서 확인하며, 확인결과 신청자격과 다르게 당첨된 사실이 판명될",
-            "reviewed": false,
-            "extractionMethod": "automatic_pdf_text"
-          },
-          {
-            "category": "eligibility",
-            "page": 1,
-            "text": "및 그 세대원은 ‘24.10.01.부터 사전당첨자 지위를 유지한 상태에서 다른 주택에 청약할 수 있습니다. 다만, 사전당첨자 및 그 세대원이 다른 주택(APT, 불법행위재공급, 규제지역 무순위)에 청약하여 당첨된 경우 사전당첨자로서의 지위를 상실하여 사전청약 주택의 입주자로 선정될 수 없습니다. ■ 신청자격은 당첨자를 대상으로 전산조회, 제출서류 등을 통해 사업주체에서 확인하며, 확인결과 신청자격과 다르게 당첨된 사실이 판명될 경우에는 부적격 당첨자로서 불이익(계약체결 불가, 일정기간 입주자저축 사용 및 입주자선정 제한 등)을 받으니 반드시 입주자모집공고문의 신청자격, 기준, 일정, 방법, 유의사항 등을 정확히 확인후 신청하시기 바랍니다. 특별공급 일반공급 신청자격 기관추천 다자녀가구 신혼부부 노부모부양 생애최초 신생아 1순위 2순위",
-            "reviewed": false,
-            "extractionMethod": "automatic_pdf_text"
-          },
-          {
-            "category": "eligibility",
-            "page": 1,
-            "text": "수 있습니다. 다만, 사전당첨자 및 그 세대원이 다른 주택(APT, 불법행위재공급, 규제지역 무순위)에 청약하여 당첨된 경우 사전당첨자로서의 지위를 상실하여 사전청약 주택의 입주자로 선정될 수 없습니다. ■ 신청자격은 당첨자를 대상으로 전산조회, 제출서류 등을 통해 사업주체에서 확인하며, 확인결과 신청자격과 다르게 당첨된 사실이 판명될 경우에는 부적격 당첨자로서 불이익(계약체결 불가, 일정기간 입주자저축 사용 및 입주자선정 제한 등)을 받으니 반드시 입주자모집공고문의 신청자격, 기준, 일정, 방법, 유의사항 등을 정확히 확인후 신청하시기 바랍니다. 특별공급 일반공급 신청자격 기관추천 다자녀가구 신혼부부 노부모부양 생애최초 신생아 1순위 2순위 청약통장 자격요건 6개월 이상, 지역별·면적별 예치금 충족",
-            "reviewed": false,
-            "extractionMethod": "automatic_pdf_text"
-          },
-          {
-            "category": "eligibility",
-            "page": 1,
-            "text": "입주자로 선정될 수 없습니다. ■ 신청자격은 당첨자를 대상으로 전산조회, 제출서류 등을 통해 사업주체에서 확인하며, 확인결과 신청자격과 다르게 당첨된 사실이 판명될 경우에는 부적격 당첨자로서 불이익(계약체결 불가, 일정기간 입주자저축 사용 및 입주자선정 제한 등)을 받으니 반드시 입주자모집공고문의 신청자격, 기준, 일정, 방법, 유의사항 등을 정확히 확인후 신청하시기 바랍니다. 특별공급 일반공급 신청자격 기관추천 다자녀가구 신혼부부 노부모부양 생애최초 신생아 1순위 2순위 청약통장 자격요건 6개월 이상, 지역별·면적별 예치금 충족 1순위(24개월 이상, 지역별·면적별 예치금 충족) 가입 세대주 요건 -",
-            "reviewed": false,
-            "extractionMethod": "automatic_pdf_text"
-          },
-          {
-            "category": "eligibility",
-            "page": 1,
-            "text": "입주자선정 제한 등)을 받으니 반드시 입주자모집공고문의 신청자격, 기준, 일정, 방법, 유의사항 등을 정확히 확인후 신청하시기 바랍니다. 특별공급 일반공급 신청자격 기관추천 다자녀가구 신혼부부 노부모부양 생애최초 신생아 1순위 2순위 청약통장 자격요건 6개월 이상, 지역별·면적별 예치금 충족 1순위(24개월 이상, 지역별·면적별 예치금 충족) 가입 세대주 요건 - - - 필요 필요 필요 필요 - 소득 또는 자산기준 -",
-            "reviewed": false,
-            "extractionMethod": "automatic_pdf_text"
-          },
-          {
-            "category": "payments",
-            "page": 7,
-            "text": "(단위: 세대, 원) 분양가격 계약금(5%) 중도금(60%) 잔금 약식표기 공급 해당 1차 2차 1차(10%) 2차(10%) 3차(10%) 4차(10%) 5차(10%) 6차(10%) (35%) 동구분 층 (타입) 세대수 세대수 대지비 건축비 부가세 계 계약 후 입주",
-            "reviewed": false,
-            "extractionMethod": "automatic_pdf_text"
-          },
-          {
-            "category": "payments",
-            "page": 7,
-            "text": "(단위: 세대, 원) 분양가격 계약금(5%) 중도금(60%) 잔금 약식표기 공급 해당 1차 2차 1차(10%) 2차(10%) 3차(10%) 4차(10%) 5차(10%) 6차(10%) (35%) 동구분 층 (타입) 세대수 세대수 대지비 건축비 부가세 계 계약 후 입주 계약 시 2027-07-",
-            "reviewed": false,
-            "extractionMethod": "automatic_pdf_text"
-          },
-          {
-            "category": "payments",
-            "page": 7,
-            "text": "㎡이하 주택은 부가가치세 적용대상이 아닙니다. ※ 본 아파트의 공급가격은 각 세대의 주택형별, 층별 등의 다양한 조건들을 고려하여 책정한 금액으로 주택형별 분양금액의 상이로 인한 이의를 제기할 수 없습니다. ※ 상기 공급금액은 각 주택형별 모두 소유권이전등기 비용, 통합취득세가 미포함된 금액입니다. ※ 중도금은 해당 주택의 건축공정이 전체 공사비(부지매입비를 제외함)의 50% 이상이 투입된 때(다만, 동별 건축공정이 30% 이상이어야 함)를 기준으로 전후 각 2회 이상 분할하여 받으며, 상기 중도금 납부일자는 예정일자로서 감리자의 건축공정 확인, 사업주체 또는 금융기관 사정에 따라 추후 변동될 수 있습니다. ※ 잔금은 사용검사일 이후에 받되, 「주택공급에 관한 규칙」 제60조에 따라 납부하여야 합니다. 다만, 임시사용승인(동별사용검사 포함)을 얻어 입주하는 경우에는 전체 입주금의 10%에 해당하는 금액을 제외한 잔금을 입주일에 납부하고, 전체입주금의 10%에 해당하는 잔금은 사용검사일 기준으로 납부하여야 합니다. (대지권에 대한 등기는 공부정리 절차 등",
-            "reviewed": false,
-            "extractionMethod": "automatic_pdf_text"
-          },
-          {
-            "category": "payments",
-            "page": 7,
-            "text": "없습니다. ※ 상기 공급금액은 각 주택형별 모두 소유권이전등기 비용, 통합취득세가 미포함된 금액입니다. ※ 중도금은 해당 주택의 건축공정이 전체 공사비(부지매입비를 제외함)의 50% 이상이 투입된 때(다만, 동별 건축공정이 30% 이상이어야 함)를 기준으로 전후 각 2회 이상 분할하여 받으며, 상기 중도금 납부일자는 예정일자로서 감리자의 건축공정 확인, 사업주체 또는 금융기관 사정에 따라 추후 변동될 수 있습니다. ※ 잔금은 사용검사일 이후에 받되, 「주택공급에 관한 규칙」 제60조에 따라 납부하여야 합니다. 다만, 임시사용승인(동별사용검사 포함)을 얻어 입주하는 경우에는 전체 입주금의 10%에 해당하는 금액을 제외한 잔금을 입주일에 납부하고, 전체입주금의 10%에 해당하는 잔금은 사용검사일 기준으로 납부하여야 합니다. (대지권에 대한 등기는 공부정리 절차 등의 이유로 실 입주일과는 관계없이 다소 지연될 수 있으며, 본 조항은 적용되지 아니합니다.) ※ 2025.10.15. 발표된 [주택시장안정화 대책 방안]에 따라 잔금대출에 대한 LTV 및 DSR 등",
-            "reviewed": false,
-            "extractionMethod": "automatic_pdf_text"
-          }
-        ],
+        "status": "no_source_pdf",
+        "sourceUrl": null,
+        "excerpts": [],
         "eligibilityAutomaticallyConfirmed": false,
         "ruleEngine": {
           "version": "v37.1",
-          "status": "preliminary",
-          "sourceUrl": "https://arc-thehue.com/pdf/notice_full.pdf?v=1",
+          "status": "unavailable",
           "resale": {
-            "status": "needs_review",
-            "label": "전매제한",
-            "reason": "명시적인 기간·적용 여부를 안전하게 확정할 수 없음",
-            "evidence": [
-              {
-                "page": 1,
-                "line": "재당첨제한 전매제한 거주의무기간 분양가상한제 택지유형",
-                "context": " 재당첨제한 전매제한 거주의무기간 분양가상한제 택지유형 "
-              },
-              {
-                "page": 3,
-                "line": "■ 위장전입 및 불법 전매제한 등을 통한 부정한 당첨자는 「주택법」 제65조 및 「주민등록법」 제37조에 따라 처벌될 수 있습니다. 또한 2021.02.19. 시행된 「주택공급에 관한 규칙」 제56조에",
-                "context": " ■ 위장전입 및 불법 전매제한 등을 통한 부정한 당첨자는 「주택법」 제65조 및 「주민등록법」 제37조에 따라 처벌될 수 있습니다. 또한 2021.02.19. 시행된 「주택공급에 관한 규칙」 제56조에 "
-              },
-              {
-                "page": 4,
-                "line": "■ 본 주택의 전매제한은 최초 당첨자발표일로부터 적용되며 기간은 아래와 같습니다.",
-                "context": " ■ 본 주택의 전매제한은 최초 당첨자발표일로부터 적용되며 기간은 아래와 같습니다. "
-              },
-              {
-                "page": 4,
-                "line": "전매제한기간 소유권이전등기일까지(다만, 그 기간이 3년을 초과하는 경우 3년) 「주택법 시행령」 제73조제1항 별표 3 규정에 따름",
-                "context": " 전매제한기간 소유권이전등기일까지(다만, 그 기간이 3년을 초과하는 경우 3년) 「주택법 시행령」 제73조제1항 별표 3 규정에 따름 "
-              }
-            ]
+            "status": "needs_review"
           },
           "occupancy": {
-            "status": "needs_review",
-            "label": "거주의무",
-            "reason": "명시적인 기간·적용 여부를 안전하게 확정할 수 없음",
-            "evidence": [
-              {
-                "page": 1,
-                "line": "재당첨제한 전매제한 거주의무기간 분양가상한제 택지유형",
-                "context": " 재당첨제한 전매제한 거주의무기간 분양가상한제 택지유형 "
-              },
-              {
-                "page": 1,
-                "line": "이에 따라 본 아파트의 전 주택형은 토지거래허가 대상으로 소유권 행사(전매, 매매, 의무거주기간, 주택처분 등)에 제한이 있으니 청약 및 계약 전 반드시 확인하시기 바랍니다.",
-                "context": "우 별도의 허가절차를 득해야 합니다. 당 사업지가 위치한 경기도 성남시는 토지거래허가구역으로, 거래 대상의 토지면적(대지지분)이 6㎡ 초과일 경우 토지거래허가 대상에 해당됩니다. 이에 따라 본 아파트의 전 주택형은 토지거래허가 대상으로 소유권 행사(전매, 매매, 의무거주기간, 주택처분 등)에 제한이 있으니 청약 및 계약 전 반드시 확인하시기 바랍니다. ※ 본 내용은 추후 정부 정책에 따라 변동될 수 있습니다."
-              }
-            ]
+            "status": "needs_review"
           },
           "eligibility": {
             "rules": {},
-            "unknownRequirements": [
-              "공급유형별 요건",
-              "세대 전체 주택 소유",
-              "재당첨 제한",
-              "소득·자산·특별공급",
-              "우선공급 지역·기간",
-              "정정공고"
-            ],
-            "ambiguous": [],
-            "mode": "explicit_common_rules_only",
             "positiveVerdictAllowed": false
           }
         },
         "note": "공고문 출처와 명시적 문구 기반 사전 판정. 최종 법적 적격 판정은 아님.",
-        "pdfPageCount": 63,
-        "sourceClass": "linked_from_notice_or_issuer_page",
-        "reason": null,
+        "reason": "official_pdf_not_discovered",
         "discovery": {
-          "pagesChecked": 3,
-          "candidatesChecked": 3,
+          "pagesChecked": 1,
+          "candidatesChecked": 0,
           "failures": []
         }
       },
@@ -43066,7 +42916,7 @@
             "gapPct": -8.4,
             "grade": 2,
             "date": "2026-12-03",
-            "ageDays": 10,
+            "ageDays": 11,
             "count": 218,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -43084,7 +42934,7 @@
             "gapPct": -11.2,
             "grade": 2,
             "date": "2026-12-04",
-            "ageDays": 9,
+            "ageDays": 10,
             "count": 73,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -43102,7 +42952,7 @@
             "gapPct": -13.5,
             "grade": 2,
             "date": "2026-12-04",
-            "ageDays": 9,
+            "ageDays": 10,
             "count": 73,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -43120,7 +42970,7 @@
             "gapPct": 0.5,
             "grade": 2,
             "date": "2026-11-03",
-            "ageDays": 40,
+            "ageDays": 41,
             "count": 45,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -43138,7 +42988,7 @@
             "gapPct": -1.0,
             "grade": 2,
             "date": "2026-11-03",
-            "ageDays": 40,
+            "ageDays": 41,
             "count": 45,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -43172,7 +43022,7 @@
           "gapPct": -8.4,
           "grade": 2,
           "date": "2026-12-03",
-          "ageDays": 10,
+          "ageDays": 11,
           "count": 218,
           "notes": [
             "위치·거래 표본·단지 차이 검토 필요"
@@ -46973,7 +46823,7 @@
         "leadCount": 0,
         "comparisonCount": 22,
         "comparableTypes": 6,
-        "generatedAt": "2026-12-13",
+        "generatedAt": "2026-12-14",
         "note": "공식 매매 신고 거래 관측과 분양·입주권, 보도 가격을 구분한 사전 탐색 자료. 실제 현재 시세 및 수익 확정 아님."
       }
     },
@@ -48867,10 +48717,10 @@
         "stage": "stage1_discovery",
         "isSpecialSupply": false,
         "phase": "upcoming",
-        "daysToDeadline": 9,
+        "daysToDeadline": 8,
         "deadlineSoon": false,
         "startSoon": false,
-        "daysToStart": 8,
+        "daysToStart": 7,
         "priority": "ordinary_notice",
         "label": "일반 공고 포착",
         "eligibilityVerified": false,
@@ -49029,7 +48879,7 @@
             "gapPct": 20.1,
             "grade": 2,
             "date": "2026-11-30",
-            "ageDays": 13,
+            "ageDays": 14,
             "count": 62,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -49047,7 +48897,7 @@
             "gapPct": -80.2,
             "grade": 2,
             "date": "2026-11-02",
-            "ageDays": 41,
+            "ageDays": 42,
             "count": 4,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -49081,7 +48931,7 @@
           "gapPct": 20.1,
           "grade": 2,
           "date": "2026-11-30",
-          "ageDays": 13,
+          "ageDays": 14,
           "count": 62,
           "notes": [
             "위치·거래 표본·단지 차이 검토 필요"
@@ -51200,7 +51050,7 @@
         "leadCount": 3,
         "comparisonCount": 10,
         "comparableTypes": 3,
-        "generatedAt": "2026-12-13",
+        "generatedAt": "2026-12-14",
         "note": "공식 매매 신고 거래 관측과 분양·입주권, 보도 가격을 구분한 사전 탐색 자료. 실제 현재 시세 및 수익 확정 아님."
       }
     },
@@ -52030,10 +51880,10 @@
         "stage": "stage1_discovery",
         "isSpecialSupply": false,
         "phase": "upcoming",
-        "daysToDeadline": 23,
+        "daysToDeadline": 22,
         "deadlineSoon": false,
         "startSoon": false,
-        "daysToStart": 8,
+        "daysToStart": 7,
         "priority": "ordinary_notice",
         "label": "일반 공고 포착",
         "eligibilityVerified": false,
@@ -54374,7 +54224,7 @@
         "leadCount": 1,
         "comparisonCount": 10,
         "comparableTypes": 3,
-        "generatedAt": "2026-12-13",
+        "generatedAt": "2026-12-14",
         "note": "공식 매매 신고 거래 관측과 분양·입주권, 보도 가격을 구분한 사전 탐색 자료. 실제 현재 시세 및 수익 확정 아님."
       }
     }
@@ -54407,9 +54257,9 @@
       "202601"
     ],
     "sameComplexVerifiedNotices": 0,
-    "deadlineSoonNotices": 0,
-    "specialDeadlineSoonNotices": 0,
-    "startsSoonNotices": 10,
+    "deadlineSoonNotices": 7,
+    "specialDeadlineSoonNotices": 3,
+    "startsSoonNotices": 3,
     "verificationPendingNotices": 13,
     "rightsReviewNotices": 0,
     "reportedRightsReviewNotices": 0,
@@ -54425,11 +54275,11 @@
     },
     "earlyPriceReviewNotices": 0,
     "algorithm": "v37-conservative-public-notice-rules",
-    "preliminaryRuleEngineNotices": 2,
+    "preliminaryRuleEngineNotices": 1,
     "preliminaryResalePeriods": 0,
     "preliminaryOccupancyPeriods": 0,
     "commonEligibilityRulesDetected": 0,
-    "autoExtractedPdfNotices": 2,
+    "autoExtractedPdfNotices": 1,
     "reviewedPdfNotices": 0,
     "noticePdfPending": 13,
     "v52PriceCardNotices": 13,
