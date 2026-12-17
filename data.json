@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T20:47:26.414431+09:00",
+  "updated_at": "2026-12-17T15:01:46.711289+09:00",
   "projects": [
     {
       "id": "apt-2026000547-2026000547",
@@ -265,10 +265,10 @@
         "stage": "stage1_discovery",
         "isSpecialSupply": false,
         "phase": "accepting_or_ending",
-        "daysToDeadline": 1,
+        "daysToDeadline": 0,
         "deadlineSoon": true,
         "startSoon": false,
-        "daysToStart": -2,
+        "daysToStart": -3,
         "priority": "deadline",
         "label": "접수 마감 임박",
         "eligibilityVerified": false,
@@ -544,7 +544,7 @@
         "leadCount": 0,
         "comparisonCount": 0,
         "comparableTypes": 0,
-        "generatedAt": "2026-12-16",
+        "generatedAt": "2026-12-17",
         "note": "공식 매매 신고 거래 관측과 분양·입주권, 보도 가격을 구분한 사전 탐색 자료. 실제 현재 시세 및 수익 확정 아님."
       }
     },
@@ -650,12 +650,26 @@
           "202602",
           "202601"
         ],
-        "transactionCount": 2582,
+        "transactionCount": 2585,
         "candidateCount": 0,
         "candidateTransactions": [],
         "displayLimit": 80,
-        "districtExplorationCount": 1829,
+        "districtExplorationCount": 1831,
         "districtExplorationTransactions": [
+          {
+            "apartment": "신원2차",
+            "legalDong": "포곡읍 둔전리",
+            "exclusiveAreaSqm": 59.96,
+            "dealAmountManwon": 24000,
+            "dealDate": "2026-12-16",
+            "floor": "2",
+            "buildYear": "1999",
+            "jibun": "147",
+            "matchingTypes": [
+              "059.9800A",
+              "059.9800B"
+            ]
+          },
           {
             "apartment": "힐스테이트용인고진역1단지",
             "legalDong": "고림동",
@@ -865,6 +879,19 @@
             ]
           },
           {
+            "apartment": "늘푸른오스카빌3단지",
+            "legalDong": "삼가동",
+            "exclusiveAreaSqm": 84.93,
+            "dealAmountManwon": 36000,
+            "dealDate": "2026-12-11",
+            "floor": "4",
+            "buildYear": "2004",
+            "jibun": "550",
+            "matchingTypes": [
+              "084.9800"
+            ]
+          },
+          {
             "apartment": "금전마을계룡리슈빌",
             "legalDong": "포곡읍 둔전리",
             "exclusiveAreaSqm": 84.992,
@@ -1036,33 +1063,6 @@
               "059.9800A",
               "059.9800B"
             ]
-          },
-          {
-            "apartment": "늘푸른오스카빌1단지",
-            "legalDong": "삼가동",
-            "exclusiveAreaSqm": 84.93,
-            "dealAmountManwon": 44500,
-            "dealDate": "2026-12-08",
-            "floor": "10",
-            "buildYear": "2004",
-            "jibun": "552",
-            "matchingTypes": [
-              "084.9800"
-            ]
-          },
-          {
-            "apartment": "풍림",
-            "legalDong": "삼가동",
-            "exclusiveAreaSqm": 59.81,
-            "dealAmountManwon": 28500,
-            "dealDate": "2026-12-07",
-            "floor": "4",
-            "buildYear": "1998",
-            "jibun": "117",
-            "matchingTypes": [
-              "059.9800A",
-              "059.9800B"
-            ]
           }
         ],
         "typeStatistics": [
@@ -1087,12 +1087,12 @@
               "latestDate": null
             },
             "districtExploration": {
-              "count": 831,
+              "count": 832,
               "apartmentCount": 52,
               "medianEok": 3.6,
               "minEok": 1.0,
               "maxEok": 6.17,
-              "latestDate": "2026-12-15"
+              "latestDate": "2026-12-16"
             },
             "evaluation": "review_only"
           },
@@ -1117,12 +1117,12 @@
               "latestDate": null
             },
             "districtExploration": {
-              "count": 831,
+              "count": 832,
               "apartmentCount": 52,
               "medianEok": 3.6,
               "minEok": 1.0,
               "maxEok": 6.17,
-              "latestDate": "2026-12-15"
+              "latestDate": "2026-12-16"
             },
             "evaluation": "review_only"
           },
@@ -1147,7 +1147,7 @@
               "latestDate": null
             },
             "districtExploration": {
-              "count": 998,
+              "count": 999,
               "apartmentCount": 78,
               "medianEok": 4.2,
               "minEok": 1.25,
@@ -1364,10 +1364,10 @@
         "stage": "stage1_discovery",
         "isSpecialSupply": false,
         "phase": "accepting_or_ending",
-        "daysToDeadline": 1,
+        "daysToDeadline": 0,
         "deadlineSoon": true,
         "startSoon": false,
-        "daysToStart": -2,
+        "daysToStart": -3,
         "priority": "deadline",
         "label": "접수 마감 임박",
         "eligibilityVerified": false,
@@ -1602,8 +1602,8 @@
                 "gapEok": -2.495,
                 "gapPct": -131.3,
                 "complexCount": 31,
-                "transactionCount": 319,
-                "latestDate": "2026-12-15",
+                "transactionCount": 320,
+                "latestDate": "2026-12-16",
                 "comparables": [
                   {
                     "name": "풍림",
@@ -1836,8 +1836,8 @@
                 "gapEok": -2.4,
                 "gapPct": -126.3,
                 "complexCount": 31,
-                "transactionCount": 319,
-                "latestDate": "2026-12-15",
+                "transactionCount": 320,
+                "latestDate": "2026-12-16",
                 "comparables": [
                   {
                     "name": "풍림",
@@ -2063,13 +2063,13 @@
               },
               {
                 "cohort": "older",
-                "referenceEok": 2.5,
+                "referenceEok": 2.5625,
                 "lowEok": 1.8,
                 "highEok": 3.125,
                 "saleEok": 5.613,
-                "gapEok": -3.113,
-                "gapPct": -124.5,
-                "complexCount": 45,
+                "gapEok": -3.0505,
+                "gapPct": -119.0,
+                "complexCount": 44,
                 "transactionCount": 293,
                 "latestDate": "2026-12-11",
                 "comparables": [
@@ -2122,9 +2122,9 @@
                     "name": "늘푸른오스카빌3단지",
                     "legalDong": "삼가동",
                     "jibun": "550",
-                    "transactionCount": 14,
+                    "transactionCount": 15,
                     "medianEok": 3.4,
-                    "latestDate": "2026-09-13",
+                    "latestDate": "2026-12-11",
                     "buildYear": 2004
                   },
                   {
@@ -2331,7 +2331,7 @@
         },
         "candidateCount": 0,
         "evidenceCount": 9,
-        "transactionCount": 2815,
+        "transactionCount": 2817,
         "disclaimer": "거래군은 시군구 단위 탐색이며 입지·층·연식 차이를 완전히 반영하지 않습니다. 가격 차이는 예상 수익이 아닙니다."
       },
       "marketV49": {
@@ -2637,8 +2637,8 @@
                 "gapEok": -2.495,
                 "gapPct": -131.3,
                 "complexCount": 32,
-                "transactionCount": 331,
-                "latestDate": "2026-12-15",
+                "transactionCount": 332,
+                "latestDate": "2026-12-16",
                 "comparables": [
                   {
                     "name": "신성",
@@ -2689,9 +2689,9 @@
                     "name": "신원2차",
                     "legalDong": "포곡읍 둔전리",
                     "jibun": "147",
-                    "medianEok": 2.435,
-                    "count": 6,
-                    "latestDate": "2026-10-30",
+                    "medianEok": 2.4,
+                    "count": 7,
+                    "latestDate": "2026-12-16",
                     "buildYear": 1999
                   },
                   {
@@ -3073,8 +3073,8 @@
                 "gapEok": -2.4,
                 "gapPct": -126.3,
                 "complexCount": 32,
-                "transactionCount": 331,
-                "latestDate": "2026-12-15",
+                "transactionCount": 332,
+                "latestDate": "2026-12-16",
                 "comparables": [
                   {
                     "name": "신성",
@@ -3125,9 +3125,9 @@
                     "name": "신원2차",
                     "legalDong": "포곡읍 둔전리",
                     "jibun": "147",
-                    "medianEok": 2.435,
-                    "count": 6,
-                    "latestDate": "2026-10-30",
+                    "medianEok": 2.4,
+                    "count": 7,
+                    "latestDate": "2026-12-16",
                     "buildYear": 1999
                   },
                   {
@@ -3599,15 +3599,15 @@
               },
               {
                 "cohort": "old_21_plus",
-                "referenceEok": 2.5,
-                "medianEok": 2.5,
-                "upperQuartileEok": 3.065,
+                "referenceEok": 2.5625,
+                "medianEok": 2.5625,
+                "upperQuartileEok": 3.0875,
                 "minEok": 0.81,
                 "maxEok": 4.0,
                 "saleEok": 5.613,
-                "gapEok": -3.113,
-                "gapPct": -124.5,
-                "complexCount": 47,
+                "gapEok": -3.0505,
+                "gapPct": -119.0,
+                "complexCount": 46,
                 "transactionCount": 320,
                 "latestDate": "2026-12-11",
                 "comparables": [
@@ -3661,8 +3661,8 @@
                     "legalDong": "삼가동",
                     "jibun": "550",
                     "medianEok": 3.4,
-                    "count": 14,
-                    "latestDate": "2026-09-13",
+                    "count": 15,
+                    "latestDate": "2026-12-11",
                     "buildYear": 2004
                   },
                   {
@@ -3953,7 +3953,7 @@
         "leadCount": 3,
         "comparisonCount": 12,
         "comparableTypes": 3,
-        "generatedAt": "2026-12-16",
+        "generatedAt": "2026-12-17",
         "note": "공식 매매 신고 거래 관측과 분양·입주권, 보도 가격을 구분한 사전 탐색 자료. 실제 현재 시세 및 수익 확정 아님."
       }
     },
@@ -4066,8 +4066,8 @@
           "202602",
           "202601"
         ],
-        "transactionCount": 2016,
-        "candidateCount": 205,
+        "transactionCount": 2026,
+        "candidateCount": 206,
         "candidateTransactions": [
           {
             "apartment": "의왕푸르지오포레움2블럭",
@@ -4080,6 +4080,19 @@
             "jibun": "607",
             "matchingTypes": [
               "059.9942A"
+            ]
+          },
+          {
+            "apartment": "부곡대우이안",
+            "legalDong": "삼동",
+            "exclusiveAreaSqm": 84.9831,
+            "dealAmountManwon": 59200,
+            "dealDate": "2026-12-12",
+            "floor": "15",
+            "buildYear": "2003",
+            "jibun": "462-20",
+            "matchingTypes": [
+              "084.9956A"
             ]
           },
           {
@@ -5095,24 +5108,50 @@
             "matchingTypes": [
               "049.9881"
             ]
-          },
-          {
-            "apartment": "부곡대우이안",
-            "legalDong": "삼동",
-            "exclusiveAreaSqm": 84.9831,
-            "dealAmountManwon": 52000,
-            "dealDate": "2026-07-28",
-            "floor": "2",
-            "buildYear": "2003",
-            "jibun": "462-20",
-            "matchingTypes": [
-              "084.9956A"
-            ]
           }
         ],
         "displayLimit": 80,
-        "districtExplorationCount": 1351,
+        "districtExplorationCount": 1359,
         "districtExplorationTransactions": [
+          {
+            "apartment": "원효",
+            "legalDong": "왕곡동",
+            "exclusiveAreaSqm": 84.87,
+            "dealAmountManwon": 55000,
+            "dealDate": "2026-12-15",
+            "floor": "16",
+            "buildYear": "1994",
+            "jibun": "599",
+            "matchingTypes": [
+              "084.9956A"
+            ]
+          },
+          {
+            "apartment": "디에이루미체",
+            "legalDong": "오전동",
+            "exclusiveAreaSqm": 74.89,
+            "dealAmountManwon": 52600,
+            "dealDate": "2026-12-12",
+            "floor": "7",
+            "buildYear": "2021",
+            "jibun": "377",
+            "matchingTypes": [
+              "074.9930"
+            ]
+          },
+          {
+            "apartment": "의왕백운 해링턴 플레이스 5단지",
+            "legalDong": "학의동",
+            "exclusiveAreaSqm": 84.9923,
+            "dealAmountManwon": 85000,
+            "dealDate": "2026-12-12",
+            "floor": "8",
+            "buildYear": "2019",
+            "jibun": "1122",
+            "matchingTypes": [
+              "084.9956A"
+            ]
+          },
           {
             "apartment": "의왕더샵캐슬",
             "legalDong": "오전동",
@@ -5231,6 +5270,19 @@
             ]
           },
           {
+            "apartment": "동백",
+            "legalDong": "오전동",
+            "exclusiveAreaSqm": 84.94,
+            "dealAmountManwon": 56000,
+            "dealDate": "2026-12-05",
+            "floor": "19",
+            "buildYear": "1995",
+            "jibun": "849",
+            "matchingTypes": [
+              "084.9956A"
+            ]
+          },
+          {
             "apartment": "백합벽산",
             "legalDong": "오전동",
             "exclusiveAreaSqm": 49.86,
@@ -5278,6 +5330,19 @@
             "floor": "8",
             "buildYear": "2002",
             "jibun": "774",
+            "matchingTypes": [
+              "084.9956A"
+            ]
+          },
+          {
+            "apartment": "래미안에버하임",
+            "legalDong": "내손동",
+            "exclusiveAreaSqm": 84.68,
+            "dealAmountManwon": 116500,
+            "dealDate": "2026-12-03",
+            "floor": "18",
+            "buildYear": "2009",
+            "jibun": "842",
             "matchingTypes": [
               "084.9956A"
             ]
@@ -5437,71 +5502,6 @@
             "matchingTypes": [
               "084.9956A"
             ]
-          },
-          {
-            "apartment": "원효",
-            "legalDong": "왕곡동",
-            "exclusiveAreaSqm": 84.87,
-            "dealAmountManwon": 50000,
-            "dealDate": "2026-11-24",
-            "floor": "9",
-            "buildYear": "1994",
-            "jibun": "599",
-            "matchingTypes": [
-              "084.9956A"
-            ]
-          },
-          {
-            "apartment": "의왕내손e편한세상",
-            "legalDong": "내손동",
-            "exclusiveAreaSqm": 84.761,
-            "dealAmountManwon": 124000,
-            "dealDate": "2026-11-21",
-            "floor": "8",
-            "buildYear": "2012",
-            "jibun": "846",
-            "matchingTypes": [
-              "084.9956A"
-            ]
-          },
-          {
-            "apartment": "인덕원푸르지오엘센트로",
-            "legalDong": "포일동",
-            "exclusiveAreaSqm": 84.9858,
-            "dealAmountManwon": 165000,
-            "dealDate": "2026-11-21",
-            "floor": "23",
-            "buildYear": "2019",
-            "jibun": "685",
-            "matchingTypes": [
-              "084.9956A"
-            ]
-          },
-          {
-            "apartment": "인덕원 센트럴 자이 2단지",
-            "legalDong": "내손동",
-            "exclusiveAreaSqm": 59.951,
-            "dealAmountManwon": 113000,
-            "dealDate": "2026-11-20",
-            "floor": "19",
-            "buildYear": "2009",
-            "jibun": "844",
-            "matchingTypes": [
-              "059.9942A"
-            ]
-          },
-          {
-            "apartment": "래미안에버하임",
-            "legalDong": "내손동",
-            "exclusiveAreaSqm": 59.75,
-            "dealAmountManwon": 105000,
-            "dealDate": "2026-11-20",
-            "floor": "25",
-            "buildYear": "2009",
-            "jibun": "842",
-            "matchingTypes": [
-              "059.9942A"
-            ]
           }
         ],
         "typeStatistics": [
@@ -5556,9 +5556,9 @@
               "latestDate": "2026-12-12"
             },
             "districtExploration": {
-              "count": 316,
+              "count": 317,
               "apartmentCount": 27,
-              "medianEok": 7.35,
+              "medianEok": 7.4,
               "minEok": 3.0,
               "maxEok": 11.7,
               "latestDate": "2026-12-12"
@@ -5586,12 +5586,12 @@
               "latestDate": "2026-11-12"
             },
             "districtExploration": {
-              "count": 55,
+              "count": 56,
               "apartmentCount": 8,
-              "medianEok": 7.4,
+              "medianEok": 7.375,
               "minEok": 5.0,
               "maxEok": 12.7,
-              "latestDate": "2026-12-11"
+              "latestDate": "2026-12-12"
             },
             "evaluation": "review_only"
           },
@@ -5600,12 +5600,12 @@
             "areaSqm": 84.9956,
             "areaSource": "model_code_estimate",
             "all": {
-              "count": 69,
+              "count": 70,
               "apartmentCount": 7,
               "medianEok": 6.4,
               "minEok": 3.4,
               "maxEok": 7.9,
-              "latestDate": "2026-11-27"
+              "latestDate": "2026-12-12"
             },
             "builtSince2015": {
               "count": 43,
@@ -5616,12 +5616,12 @@
               "latestDate": "2026-11-27"
             },
             "districtExploration": {
-              "count": 913,
+              "count": 919,
               "apartmentCount": 50,
               "medianEok": 8.0,
               "minEok": 3.0,
-              "maxEok": 16.6,
-              "latestDate": "2026-12-09"
+              "maxEok": 16.5,
+              "latestDate": "2026-12-15"
             },
             "evaluation": "review_only"
           }
@@ -5915,10 +5915,10 @@
         "stage": "stage1_discovery",
         "isSpecialSupply": false,
         "phase": "accepting_or_ending",
-        "daysToDeadline": 1,
+        "daysToDeadline": 0,
         "deadlineSoon": true,
         "startSoon": false,
-        "daysToStart": -2,
+        "daysToStart": -3,
         "priority": "deadline",
         "label": "접수 마감 임박",
         "eligibilityVerified": false,
@@ -6094,7 +6094,7 @@
             "gapPct": -83.2,
             "grade": 2,
             "date": "2026-11-27",
-            "ageDays": 19,
+            "ageDays": 20,
             "count": 42,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -6112,7 +6112,7 @@
             "gapPct": -22.5,
             "grade": 2,
             "date": "2026-12-12",
-            "ageDays": 4,
+            "ageDays": 5,
             "count": 34,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -6130,7 +6130,7 @@
             "gapPct": -11.5,
             "grade": 2,
             "date": "2026-10-22",
-            "ageDays": 55,
+            "ageDays": 56,
             "count": 18,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -6148,7 +6148,7 @@
             "gapPct": -31.5,
             "grade": 2,
             "date": "2026-11-12",
-            "ageDays": 34,
+            "ageDays": 35,
             "count": 16,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -6182,7 +6182,7 @@
           "gapPct": -83.2,
           "grade": 2,
           "date": "2026-11-27",
-          "ageDays": 19,
+          "ageDays": 20,
           "count": 42,
           "notes": [
             "위치·거래 표본·단지 차이 검토 필요"
@@ -6406,19 +6406,19 @@
             "cohort": "2014년 이전 준공",
             "medianEok": 4.47,
             "lowEok": 3.4375,
-            "highEok": 5.13,
-            "transactionCount": 25,
+            "highEok": 5.14,
+            "transactionCount": 26,
             "complexCount": 5,
-            "latestDate": "2026-11-18",
+            "latestDate": "2026-12-12",
             "locationVerified": false,
             "method": "same_legal_dong_area_and_build_cohort",
             "comparables": [
               {
                 "name": "부곡대우이안",
                 "jibun": "462-20",
-                "count": 11,
-                "medianEok": 5.13,
-                "latestDate": "2026-08-07"
+                "count": 12,
+                "medianEok": 5.14,
+                "latestDate": "2026-12-12"
               },
               {
                 "name": "새천년미주",
@@ -6593,7 +6593,7 @@
                 "gapEok": -1.025,
                 "gapPct": -16.2,
                 "complexCount": 8,
-                "transactionCount": 111,
+                "transactionCount": 112,
                 "latestDate": "2026-12-12",
                 "comparables": [
                   {
@@ -6627,9 +6627,9 @@
                     "name": "e편한세상고천파크루체",
                     "legalDong": "고천동",
                     "jibun": "522",
-                    "transactionCount": 8,
-                    "medianEok": 7.435,
-                    "latestDate": "2026-11-12",
+                    "transactionCount": 9,
+                    "medianEok": 7.57,
+                    "latestDate": "2026-11-22",
                     "buildYear": 2023
                   },
                   {
@@ -6907,14 +6907,14 @@
               {
                 "cohort": "newer_2015",
                 "referenceEok": 7.07,
-                "lowEok": 5.05,
+                "lowEok": 5.1,
                 "highEok": 7.175,
                 "saleEok": 8.62,
                 "gapEok": -1.55,
                 "gapPct": -21.9,
                 "complexCount": 8,
-                "transactionCount": 50,
-                "latestDate": "2026-12-09",
+                "transactionCount": 51,
+                "latestDate": "2026-12-12",
                 "comparables": [
                   {
                     "name": "백운밸리레이크포레4단지",
@@ -6965,9 +6965,9 @@
                     "name": "디에이루미체",
                     "legalDong": "오전동",
                     "jibun": "377",
-                    "transactionCount": 2,
-                    "medianEok": 5.05,
-                    "latestDate": "2026-08-24",
+                    "transactionCount": 3,
+                    "medianEok": 5.1,
+                    "latestDate": "2026-12-12",
                     "buildYear": 2021
                   },
                   {
@@ -7130,14 +7130,14 @@
                 "gapPct": -19.2,
                 "complexCount": 12,
                 "transactionCount": 280,
-                "latestDate": "2026-12-07",
+                "latestDate": "2026-12-12",
                 "comparables": [
                   {
                     "name": "인덕원푸르지오엘센트로",
                     "legalDong": "포일동",
                     "jibun": "685",
-                    "transactionCount": 52,
-                    "medianEok": 14.615,
+                    "transactionCount": 51,
+                    "medianEok": 14.6,
                     "latestDate": "2026-11-24",
                     "buildYear": 2019
                   },
@@ -7172,9 +7172,9 @@
                     "name": "의왕백운 해링턴 플레이스 5단지",
                     "legalDong": "학의동",
                     "jibun": "1122",
-                    "transactionCount": 29,
-                    "medianEok": 8.48,
-                    "latestDate": "2026-11-12",
+                    "transactionCount": 30,
+                    "medianEok": 8.49,
+                    "latestDate": "2026-12-12",
                     "buildYear": 2019
                   },
                   {
@@ -7211,13 +7211,13 @@
                 "cohort": "older",
                 "referenceEok": 5.05,
                 "lowEok": 4.39,
-                "highEok": 6.85,
+                "highEok": 6.9,
                 "saleEok": 9.62,
                 "gapEok": -4.57,
                 "gapPct": -90.5,
                 "complexCount": 39,
-                "transactionCount": 564,
-                "latestDate": "2026-12-09",
+                "transactionCount": 569,
+                "latestDate": "2026-12-15",
                 "comparables": [
                   {
                     "name": "모락산현대",
@@ -7250,9 +7250,9 @@
                     "name": "동백",
                     "legalDong": "오전동",
                     "jibun": "849",
-                    "transactionCount": 35,
+                    "transactionCount": 36,
                     "medianEok": 4.95,
-                    "latestDate": "2026-12-03",
+                    "latestDate": "2026-12-05",
                     "buildYear": 1995
                   },
                   {
@@ -7265,6 +7265,15 @@
                     "buildYear": 2001
                   },
                   {
+                    "name": "반도보라빌리지1",
+                    "legalDong": "내손동",
+                    "jibun": "771",
+                    "transactionCount": 28,
+                    "medianEok": 6.9,
+                    "latestDate": "2026-11-24",
+                    "buildYear": 2002
+                  },
+                  {
                     "name": "대명구름채",
                     "legalDong": "오전동",
                     "jibun": "28",
@@ -7272,15 +7281,6 @@
                     "medianEok": 5.8,
                     "latestDate": "2026-11-11",
                     "buildYear": 2004
-                  },
-                  {
-                    "name": "반도보라빌리지1",
-                    "legalDong": "내손동",
-                    "jibun": "771",
-                    "transactionCount": 27,
-                    "medianEok": 6.85,
-                    "latestDate": "2026-11-06",
-                    "buildYear": 2002
                   },
                   {
                     "name": "삼성래미안",
@@ -7303,8 +7303,8 @@
                 "gapEok": -0.295,
                 "gapPct": -3.2,
                 "complexCount": 14,
-                "transactionCount": 264,
-                "latestDate": "2026-11-28",
+                "transactionCount": 266,
+                "latestDate": "2026-12-03",
                 "comparables": [
                   {
                     "name": "의왕내손e편한세상",
@@ -7364,9 +7364,9 @@
                     "name": "래미안에버하임",
                     "legalDong": "내손동",
                     "jibun": "842",
-                    "transactionCount": 12,
-                    "medianEok": 9.785,
-                    "latestDate": "2026-08-21",
+                    "transactionCount": 14,
+                    "medianEok": 10.125,
+                    "latestDate": "2026-12-03",
                     "buildYear": 2009
                   },
                   {
@@ -7467,14 +7467,14 @@
           "gapPct": -19.2,
           "complexCount": 12,
           "transactionCount": 280,
-          "latestDate": "2026-12-07",
+          "latestDate": "2026-12-12",
           "comparables": [
             {
               "name": "인덕원푸르지오엘센트로",
               "legalDong": "포일동",
               "jibun": "685",
-              "transactionCount": 52,
-              "medianEok": 14.615,
+              "transactionCount": 51,
+              "medianEok": 14.6,
               "latestDate": "2026-11-24",
               "buildYear": 2019
             },
@@ -7509,9 +7509,9 @@
               "name": "의왕백운 해링턴 플레이스 5단지",
               "legalDong": "학의동",
               "jibun": "1122",
-              "transactionCount": 29,
-              "medianEok": 8.48,
-              "latestDate": "2026-11-12",
+              "transactionCount": 30,
+              "medianEok": 8.49,
+              "latestDate": "2026-12-12",
               "buildYear": 2019
             },
             {
@@ -7546,7 +7546,7 @@
         },
         "candidateCount": 1,
         "evidenceCount": 11,
-        "transactionCount": 1845,
+        "transactionCount": 1854,
         "disclaimer": "거래군은 시군구 단위 탐색이며 입지·층·연식 차이를 완전히 반영하지 않습니다. 가격 차이는 예상 수익이 아닙니다."
       },
       "marketV49": {
@@ -7728,16 +7728,16 @@
             "bands": [
               {
                 "cohort": "new_0_5",
-                "referenceEok": 7.5762,
-                "medianEok": 7.2175,
-                "upperQuartileEok": 7.5762,
+                "referenceEok": 7.6775,
+                "medianEok": 7.285,
+                "upperQuartileEok": 7.6775,
                 "minEok": 4.225,
                 "maxEok": 8.0,
                 "saleEok": 7.35,
-                "gapEok": 0.2263,
-                "gapPct": 3.0,
+                "gapEok": 0.3275,
+                "gapPct": 4.3,
                 "complexCount": 4,
-                "transactionCount": 42,
+                "transactionCount": 43,
                 "latestDate": "2026-12-12",
                 "comparables": [
                   {
@@ -7753,9 +7753,9 @@
                     "name": "e편한세상고천파크루체",
                     "legalDong": "고천동",
                     "jibun": "522",
-                    "medianEok": 7.435,
-                    "count": 8,
-                    "latestDate": "2026-11-12",
+                    "medianEok": 7.57,
+                    "count": 9,
+                    "latestDate": "2026-11-22",
                     "buildYear": 2023
                   },
                   {
@@ -8074,17 +8074,17 @@
             "bands": [
               {
                 "cohort": "new_0_5",
-                "referenceEok": 10.7875,
-                "medianEok": 8.875,
-                "upperQuartileEok": 10.7875,
-                "minEok": 5.05,
+                "referenceEok": 10.8,
+                "medianEok": 8.9,
+                "upperQuartileEok": 10.8,
+                "minEok": 5.1,
                 "maxEok": 12.7,
                 "saleEok": 8.62,
-                "gapEok": 2.1675,
-                "gapPct": 20.1,
+                "gapEok": 2.18,
+                "gapPct": 20.2,
                 "complexCount": 2,
-                "transactionCount": 3,
-                "latestDate": "2026-12-09",
+                "transactionCount": 4,
+                "latestDate": "2026-12-12",
                 "comparables": [
                   {
                     "name": "인덕원자이SKVIEW",
@@ -8099,9 +8099,9 @@
                     "name": "디에이루미체",
                     "legalDong": "오전동",
                     "jibun": "377",
-                    "medianEok": 5.05,
-                    "count": 2,
-                    "latestDate": "2026-08-24",
+                    "medianEok": 5.1,
+                    "count": 3,
+                    "latestDate": "2026-12-12",
                     "buildYear": 2021
                   }
                 ],
@@ -8317,15 +8317,15 @@
               {
                 "type": "074.9930",
                 "saleEok": 8.62,
-                "referenceEok": 10.7875,
-                "gapEok": 2.1675,
-                "gapPct": 20.1,
+                "referenceEok": 10.8,
+                "gapEok": 2.18,
+                "gapPct": 20.2,
                 "source": "new_0_5",
                 "sourceLabel": "신축·준신축 단지별 거래 중 상위 25% 가격",
                 "confidence": "observed",
-                "importance": 94.335,
-                "count": 3,
-                "date": "2026-12-09",
+                "importance": 94.36,
+                "count": 4,
+                "date": "2026-12-12",
                 "category": "apartment"
               }
             ],
@@ -8389,20 +8389,20 @@
                 "medianEok": 8.1,
                 "upperQuartileEok": 8.4,
                 "minEok": 3.65,
-                "maxEok": 14.615,
+                "maxEok": 14.6,
                 "saleEok": 9.62,
                 "gapEok": -1.22,
                 "gapPct": -14.5,
                 "complexCount": 9,
                 "transactionCount": 234,
-                "latestDate": "2026-12-07",
+                "latestDate": "2026-12-12",
                 "comparables": [
                   {
                     "name": "인덕원푸르지오엘센트로",
                     "legalDong": "포일동",
                     "jibun": "685",
-                    "medianEok": 14.615,
-                    "count": 52,
+                    "medianEok": 14.6,
+                    "count": 51,
                     "latestDate": "2026-11-24",
                     "buildYear": 2019
                   },
@@ -8410,9 +8410,9 @@
                     "name": "의왕백운 해링턴 플레이스 5단지",
                     "legalDong": "학의동",
                     "jibun": "1122",
-                    "medianEok": 8.48,
-                    "count": 29,
-                    "latestDate": "2026-11-12",
+                    "medianEok": 8.49,
+                    "count": 30,
+                    "latestDate": "2026-12-12",
                     "buildYear": 2019
                   },
                   {
@@ -8494,8 +8494,8 @@
                 "gapEok": -0.27,
                 "gapPct": -2.9,
                 "complexCount": 13,
-                "transactionCount": 259,
-                "latestDate": "2026-11-28",
+                "transactionCount": 261,
+                "latestDate": "2026-12-03",
                 "comparables": [
                   {
                     "name": "인덕원 센트럴 자이 1단지",
@@ -8546,9 +8546,9 @@
                     "name": "래미안에버하임",
                     "legalDong": "내손동",
                     "jibun": "842",
-                    "medianEok": 9.785,
-                    "count": 12,
-                    "latestDate": "2026-08-21",
+                    "medianEok": 10.125,
+                    "count": 14,
+                    "latestDate": "2026-12-03",
                     "buildYear": 2009
                   },
                   {
@@ -8621,8 +8621,8 @@
                 "gapEok": -4.545,
                 "gapPct": -89.6,
                 "complexCount": 40,
-                "transactionCount": 569,
-                "latestDate": "2026-12-09",
+                "transactionCount": 574,
+                "latestDate": "2026-12-15",
                 "comparables": [
                   {
                     "name": "인덕원삼호",
@@ -8682,8 +8682,8 @@
                     "name": "의왕상록",
                     "legalDong": "내손동",
                     "jibun": "790",
-                    "medianEok": 7.125,
-                    "count": 22,
+                    "medianEok": 7.15,
+                    "count": 23,
                     "latestDate": "2026-11-17",
                     "buildYear": 2002
                   },
@@ -8700,9 +8700,9 @@
                     "name": "반도보라빌리지1",
                     "legalDong": "내손동",
                     "jibun": "771",
-                    "medianEok": 6.85,
-                    "count": 27,
-                    "latestDate": "2026-11-06",
+                    "medianEok": 6.9,
+                    "count": 28,
+                    "latestDate": "2026-11-24",
                     "buildYear": 2002
                   },
                   {
@@ -8747,15 +8747,15 @@
         "bestSignal": {
           "type": "074.9930",
           "saleEok": 8.62,
-          "referenceEok": 10.7875,
-          "gapEok": 2.1675,
-          "gapPct": 20.1,
+          "referenceEok": 10.8,
+          "gapEok": 2.18,
+          "gapPct": 20.2,
           "source": "new_0_5",
           "sourceLabel": "신축·준신축 단지별 거래 중 상위 25% 가격",
           "confidence": "observed",
-          "importance": 94.335,
-          "count": 3,
-          "date": "2026-12-09",
+          "importance": 94.36,
+          "count": 4,
+          "date": "2026-12-12",
           "category": "apartment"
         },
         "candidate": true,
@@ -8770,12 +8770,12 @@
         "baseline": {
           "type": "059.9942A",
           "saleEok": 7.35,
-          "referenceEok": 7.5762,
-          "gapEok": 0.2262,
+          "referenceEok": 7.6775,
+          "gapEok": 0.3275,
           "cohort": "new_0_5",
           "category": "apartment",
           "source": "new_0_5",
-          "transactionCount": 42,
+          "transactionCount": 43,
           "complexCount": 4,
           "latestDate": "2026-12-12",
           "comparables": [
@@ -8792,9 +8792,9 @@
               "name": "e편한세상고천파크루체",
               "legalDong": "고천동",
               "jibun": "522",
-              "medianEok": 7.435,
-              "count": 8,
-              "latestDate": "2026-11-12",
+              "medianEok": 7.57,
+              "count": 9,
+              "latestDate": "2026-11-22",
               "buildYear": 2023
             },
             {
@@ -8824,14 +8824,14 @@
         "headline": {
           "type": "074.9930",
           "saleEok": 8.62,
-          "referenceEok": 10.7875,
-          "gapEok": 2.1675,
+          "referenceEok": 10.8,
+          "gapEok": 2.18,
           "cohort": "new_0_5",
           "category": "apartment",
           "source": "new_0_5",
-          "transactionCount": 3,
+          "transactionCount": 4,
           "complexCount": 2,
-          "latestDate": "2026-12-09",
+          "latestDate": "2026-12-12",
           "comparables": [
             {
               "name": "인덕원자이SKVIEW",
@@ -8846,9 +8846,9 @@
               "name": "디에이루미체",
               "legalDong": "오전동",
               "jibun": "377",
-              "medianEok": 5.05,
-              "count": 2,
-              "latestDate": "2026-08-24",
+              "medianEok": 5.1,
+              "count": 3,
+              "latestDate": "2026-12-12",
               "buildYear": 2021
             }
           ],
@@ -8861,7 +8861,7 @@
         "leadCount": 2,
         "comparisonCount": 14,
         "comparableTypes": 4,
-        "generatedAt": "2026-12-16",
+        "generatedAt": "2026-12-17",
         "note": "공식 매매 신고 거래 관측과 분양·입주권, 보도 가격을 구분한 사전 탐색 자료. 실제 현재 시세 및 수익 확정 아님."
       }
     },
@@ -8974,7 +8974,7 @@
           "202602",
           "202601"
         ],
-        "transactionCount": 5320,
+        "transactionCount": 5332,
         "candidateCount": 145,
         "candidateTransactions": [
           {
@@ -10068,8 +10068,75 @@
           }
         ],
         "displayLimit": 80,
-        "districtExplorationCount": 3737,
+        "districtExplorationCount": 3750,
         "districtExplorationTransactions": [
+          {
+            "apartment": "산들마을(신안)",
+            "legalDong": "민락동",
+            "exclusiveAreaSqm": 60.0,
+            "dealAmountManwon": 26000,
+            "dealDate": "2026-12-16",
+            "floor": "17",
+            "buildYear": "1999",
+            "jibun": "691-1",
+            "matchingTypes": [
+              "059.0000A",
+              "059.0000B"
+            ]
+          },
+          {
+            "apartment": "한국아파트",
+            "legalDong": "신곡동",
+            "exclusiveAreaSqm": 59.886,
+            "dealAmountManwon": 26000,
+            "dealDate": "2026-12-15",
+            "floor": "15",
+            "buildYear": "1999",
+            "jibun": "727-1",
+            "matchingTypes": [
+              "059.0000A",
+              "059.0000B"
+            ]
+          },
+          {
+            "apartment": "대광로제비앙더퍼스트",
+            "legalDong": "산곡동",
+            "exclusiveAreaSqm": 84.9265,
+            "dealAmountManwon": 50000,
+            "dealDate": "2026-12-15",
+            "floor": "21",
+            "buildYear": "2020",
+            "jibun": "676",
+            "matchingTypes": [
+              "084.0000A"
+            ]
+          },
+          {
+            "apartment": "신곡서해",
+            "legalDong": "신곡동",
+            "exclusiveAreaSqm": 84.93,
+            "dealAmountManwon": 32800,
+            "dealDate": "2026-12-15",
+            "floor": "22",
+            "buildYear": "1998",
+            "jibun": "353-43",
+            "matchingTypes": [
+              "084.0000A"
+            ]
+          },
+          {
+            "apartment": "녹양힐스테이트",
+            "legalDong": "녹양동",
+            "exclusiveAreaSqm": 84.96,
+            "dealAmountManwon": 35000,
+            "dealDate": "2026-12-15",
+            "floor": "15",
+            "buildYear": "2006",
+            "jibun": "355",
+            "matchingTypes": [
+              "084.0000A"
+            ]
+          },
           {
             "apartment": "건영",
             "legalDong": "용현동",
@@ -10094,6 +10161,20 @@
             "jibun": "393-11",
             "matchingTypes": [
               "084.0000A"
+            ]
+          },
+          {
+            "apartment": "의정부롯데캐슬골드파크2단지",
+            "legalDong": "의정부동",
+            "exclusiveAreaSqm": 59.97,
+            "dealAmountManwon": 48700,
+            "dealDate": "2026-12-14",
+            "floor": "5",
+            "buildYear": "2018",
+            "jibun": "720",
+            "matchingTypes": [
+              "059.0000A",
+              "059.0000B"
             ]
           },
           {
@@ -10151,6 +10232,19 @@
             ]
           },
           {
+            "apartment": "동아",
+            "legalDong": "장암동",
+            "exclusiveAreaSqm": 84.97,
+            "dealAmountManwon": 42500,
+            "dealDate": "2026-12-14",
+            "floor": "8",
+            "buildYear": "1997",
+            "jibun": "20",
+            "matchingTypes": [
+              "084.0000A"
+            ]
+          },
+          {
             "apartment": "상록아이파크",
             "legalDong": "신곡동",
             "exclusiveAreaSqm": 84.15,
@@ -10161,6 +10255,34 @@
             "jibun": "767-2",
             "matchingTypes": [
               "084.0000A"
+            ]
+          },
+          {
+            "apartment": "주공그린빌4",
+            "legalDong": "신곡동",
+            "exclusiveAreaSqm": 59.06,
+            "dealAmountManwon": 28000,
+            "dealDate": "2026-12-12",
+            "floor": "18",
+            "buildYear": "2003",
+            "jibun": "755-1",
+            "matchingTypes": [
+              "059.0000A",
+              "059.0000B"
+            ]
+          },
+          {
+            "apartment": "벽산블루밍",
+            "legalDong": "금오동",
+            "exclusiveAreaSqm": 59.994,
+            "dealAmountManwon": 26000,
+            "dealDate": "2026-12-12",
+            "floor": "3",
+            "buildYear": "2005",
+            "jibun": "453-1",
+            "matchingTypes": [
+              "059.0000A",
+              "059.0000B"
             ]
           },
           {
@@ -10350,128 +10472,6 @@
             "matchingTypes": [
               "084.0000A"
             ]
-          },
-          {
-            "apartment": "e편한세상신곡파크비스타",
-            "legalDong": "신곡동",
-            "exclusiveAreaSqm": 59.7748,
-            "dealAmountManwon": 41700,
-            "dealDate": "2026-12-12",
-            "floor": "3",
-            "buildYear": "2019",
-            "jibun": "816",
-            "matchingTypes": [
-              "059.0000A",
-              "059.0000B"
-            ]
-          },
-          {
-            "apartment": "힐스테이트녹양역",
-            "legalDong": "가능동",
-            "exclusiveAreaSqm": 59.8568,
-            "dealAmountManwon": 38500,
-            "dealDate": "2026-12-11",
-            "floor": "25",
-            "buildYear": "2018",
-            "jibun": "50",
-            "matchingTypes": [
-              "059.0000A",
-              "059.0000B"
-            ]
-          },
-          {
-            "apartment": "웰링턴",
-            "legalDong": "용현동",
-            "exclusiveAreaSqm": 59.7554,
-            "dealAmountManwon": 21300,
-            "dealDate": "2026-12-11",
-            "floor": "17",
-            "buildYear": "2020",
-            "jibun": "276-2",
-            "matchingTypes": [
-              "059.0000A",
-              "059.0000B"
-            ]
-          },
-          {
-            "apartment": "벽산블루밍",
-            "legalDong": "금오동",
-            "exclusiveAreaSqm": 84.966,
-            "dealAmountManwon": 34000,
-            "dealDate": "2026-12-11",
-            "floor": "15",
-            "buildYear": "2005",
-            "jibun": "453-1",
-            "matchingTypes": [
-              "084.0000A"
-            ]
-          },
-          {
-            "apartment": "호반베르디움1차",
-            "legalDong": "민락동",
-            "exclusiveAreaSqm": 84.9788,
-            "dealAmountManwon": 57500,
-            "dealDate": "2026-12-11",
-            "floor": "15",
-            "buildYear": "2017",
-            "jibun": "847",
-            "matchingTypes": [
-              "084.0000A"
-            ]
-          },
-          {
-            "apartment": "호반베르디움1차",
-            "legalDong": "민락동",
-            "exclusiveAreaSqm": 84.9788,
-            "dealAmountManwon": 54800,
-            "dealDate": "2026-12-11",
-            "floor": "5",
-            "buildYear": "2017",
-            "jibun": "847",
-            "matchingTypes": [
-              "084.0000A"
-            ]
-          },
-          {
-            "apartment": "신일1",
-            "legalDong": "신곡동",
-            "exclusiveAreaSqm": 59.878,
-            "dealAmountManwon": 21300,
-            "dealDate": "2026-12-11",
-            "floor": "7",
-            "buildYear": "1997",
-            "jibun": "456",
-            "matchingTypes": [
-              "059.0000A",
-              "059.0000B"
-            ]
-          },
-          {
-            "apartment": "휴먼시아(4단지)",
-            "legalDong": "녹양동",
-            "exclusiveAreaSqm": 84.91,
-            "dealAmountManwon": 40000,
-            "dealDate": "2026-12-11",
-            "floor": "9",
-            "buildYear": "2008",
-            "jibun": "405",
-            "matchingTypes": [
-              "084.0000A"
-            ]
-          },
-          {
-            "apartment": "한일유앤아이",
-            "legalDong": "신곡동",
-            "exclusiveAreaSqm": 59.9959,
-            "dealAmountManwon": 27500,
-            "dealDate": "2026-12-11",
-            "floor": "15",
-            "buildYear": "2006",
-            "jibun": "393-11",
-            "matchingTypes": [
-              "059.0000A",
-              "059.0000B"
-            ]
           }
         ],
         "typeStatistics": [
@@ -10496,12 +10496,12 @@
               "latestDate": "2026-12-12"
             },
             "districtExploration": {
-              "count": 1732,
+              "count": 1742,
               "apartmentCount": 136,
               "medianEok": 2.85,
               "minEok": 1.15,
               "maxEok": 7.0,
-              "latestDate": "2026-12-14"
+              "latestDate": "2026-12-16"
             },
             "evaluation": "review_only"
           },
@@ -10526,12 +10526,12 @@
               "latestDate": "2026-12-12"
             },
             "districtExploration": {
-              "count": 1732,
+              "count": 1742,
               "apartmentCount": 136,
               "medianEok": 2.85,
               "minEok": 1.15,
               "maxEok": 7.0,
-              "latestDate": "2026-12-14"
+              "latestDate": "2026-12-16"
             },
             "evaluation": "review_only"
           },
@@ -10586,7 +10586,7 @@
               "latestDate": "2026-12-09"
             },
             "districtExploration": {
-              "count": 1723,
+              "count": 1726,
               "apartmentCount": 157,
               "medianEok": 4.05,
               "minEok": 1.4,
@@ -10604,7 +10604,7 @@
         "modelType": "084.0000A",
         "referencePriceEok": 6.3,
         "scopeLabel": "2km 이내·2015년 이후 준공 거래 참고",
-        "transactionCount": 115,
+        "transactionCount": 116,
         "apartmentCount": 5,
         "distanceChecked": true,
         "geocodingEnabled": true,
@@ -10790,7 +10790,7 @@
             "scopeLabel": "2km 이내·2015년 이후 준공 거래 참고",
             "referencePriceEok": 6.3,
             "complexCount": 5,
-            "transactionCount": 115,
+            "transactionCount": 116,
             "smallSample": false,
             "comparisonQuality": "review",
             "apartmentComparisons": [
@@ -10822,9 +10822,9 @@
                 "buildYear": 2020,
                 "distanceKm": 1.113,
                 "scope": "distance_checked",
-                "count": 35,
-                "medianEok": 4.9,
-                "latestDate": "2026-11-25",
+                "count": 36,
+                "medianEok": 4.91,
+                "latestDate": "2026-12-15",
                 "areaSqm": 84.93
               },
               {
@@ -10984,10 +10984,10 @@
         "stage": "stage1_discovery",
         "isSpecialSupply": false,
         "phase": "accepting_or_ending",
-        "daysToDeadline": 2,
+        "daysToDeadline": 1,
         "deadlineSoon": true,
         "startSoon": false,
-        "daysToStart": -1,
+        "daysToStart": -2,
         "priority": "deadline",
         "label": "접수 마감 임박",
         "eligibilityVerified": false,
@@ -11027,14 +11027,14 @@
             "observedGapEok": 0.1419,
             "observedGapPct": 2.3,
             "apartmentCount": 5,
-            "transactionCount": 115,
+            "transactionCount": 116,
             "distanceVerified": true,
             "areaSource": "model_code_estimate",
             "coverageComplete": true,
-            "complexPriceDispersionPct": 43.9,
+            "complexPriceDispersionPct": 43.6,
             "qualityGatePassed": false,
             "scopeLabel": "2km 이내·2015년 이후 준공 거래 참고",
-            "latestComparisonDate": "2026-12-09"
+            "latestComparisonDate": "2026-12-15"
           },
           {
             "type": "059.0000B",
@@ -11131,7 +11131,7 @@
         "evidenceLevel": "distance_checked_apartment_sales",
         "evidenceReason": "위치 검증한 주변 아파트 매매 비교. 같은 단지 거래는 아닙니다.",
         "sameComplexTradeCount": 0,
-        "nearbyTradeCount": 115,
+        "nearbyTradeCount": 116,
         "areaVerified": false,
         "priceAvailable": true,
         "minTypePriceEok": 4.477,
@@ -11162,9 +11162,9 @@
             "gapEok": 0.1419,
             "gapPct": 2.3,
             "grade": 2,
-            "date": "2026-12-09",
-            "ageDays": 7,
-            "count": 115,
+            "date": "2026-12-15",
+            "ageDays": 2,
+            "count": 116,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
             ],
@@ -11181,7 +11181,7 @@
             "gapPct": -1.3,
             "grade": 2,
             "date": "2026-12-12",
-            "ageDays": 4,
+            "ageDays": 5,
             "count": 80,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -11199,7 +11199,7 @@
             "gapPct": -1.4,
             "grade": 2,
             "date": "2026-12-12",
-            "ageDays": 4,
+            "ageDays": 5,
             "count": 80,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -11217,7 +11217,7 @@
             "gapPct": 5.9,
             "grade": 2,
             "date": "2026-12-01",
-            "ageDays": 15,
+            "ageDays": 16,
             "count": 44,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -11250,9 +11250,9 @@
           "gapEok": 0.1419,
           "gapPct": 2.3,
           "grade": 2,
-          "date": "2026-12-09",
-          "ageDays": 7,
-          "count": 115,
+          "date": "2026-12-15",
+          "ageDays": 2,
+          "count": 116,
           "notes": [
             "위치·거래 표본·단지 차이 검토 필요"
           ],
@@ -11386,15 +11386,15 @@
                 "gapEok": -0.4807,
                 "gapPct": -12.0,
                 "complexCount": 28,
-                "transactionCount": 733,
+                "transactionCount": 735,
                 "latestDate": "2026-12-14",
                 "comparables": [
                   {
                     "name": "의정부역센트럴자이앤위브캐슬",
                     "legalDong": "의정부동",
                     "jibun": "724",
-                    "transactionCount": 122,
-                    "medianEok": 6.36,
+                    "transactionCount": 123,
+                    "medianEok": 6.37,
                     "latestDate": "2026-12-05",
                     "buildYear": 2022
                   },
@@ -11473,8 +11473,8 @@
                 "gapEok": -1.9907,
                 "gapPct": -79.9,
                 "complexCount": 93,
-                "transactionCount": 1056,
-                "latestDate": "2026-12-14",
+                "transactionCount": 1063,
+                "latestDate": "2026-12-16",
                 "comparables": [
                   {
                     "name": "송산주공1단지",
@@ -11489,8 +11489,8 @@
                     "name": "금오주공그린빌3",
                     "legalDong": "금오동",
                     "jibun": "476-1",
-                    "transactionCount": 40,
-                    "medianEok": 2.805,
+                    "transactionCount": 41,
+                    "medianEok": 2.81,
                     "latestDate": "2026-12-08",
                     "buildYear": 2003
                   },
@@ -11531,6 +11531,15 @@
                     "buildYear": 1998
                   },
                   {
+                    "name": "산들마을(신안)",
+                    "legalDong": "민락동",
+                    "jibun": "691-1",
+                    "transactionCount": 29,
+                    "medianEok": 2.45,
+                    "latestDate": "2026-12-16",
+                    "buildYear": 1999
+                  },
+                  {
                     "name": "신곡주공4",
                     "legalDong": "신곡동",
                     "jibun": "754",
@@ -11538,15 +11547,6 @@
                     "medianEok": 2.425,
                     "latestDate": "2026-11-30",
                     "buildYear": 2001
-                  },
-                  {
-                    "name": "산들마을(신안)",
-                    "legalDong": "민락동",
-                    "jibun": "691-1",
-                    "transactionCount": 28,
-                    "medianEok": 2.44,
-                    "latestDate": "2026-11-04",
-                    "buildYear": 1999
                   }
                 ],
                 "note": "동일 시군구 내 유사 면적 거래군. 대상 단지의 실제 시세가 아닙니다."
@@ -11560,9 +11560,18 @@
                 "gapEok": -1.6407,
                 "gapPct": -57.8,
                 "complexCount": 20,
-                "transactionCount": 129,
-                "latestDate": "2026-12-11",
+                "transactionCount": 130,
+                "latestDate": "2026-12-12",
                 "comparables": [
+                  {
+                    "name": "벽산블루밍",
+                    "legalDong": "금오동",
+                    "jibun": "453-1",
+                    "transactionCount": 16,
+                    "medianEok": 2.65,
+                    "latestDate": "2026-12-12",
+                    "buildYear": 2005
+                  },
                   {
                     "name": "녹양힐스테이트",
                     "legalDong": "녹양동",
@@ -11571,15 +11580,6 @@
                     "medianEok": 2.8,
                     "latestDate": "2026-10-12",
                     "buildYear": 2006
-                  },
-                  {
-                    "name": "벽산블루밍",
-                    "legalDong": "금오동",
-                    "jibun": "453-1",
-                    "transactionCount": 15,
-                    "medianEok": 2.65,
-                    "latestDate": "2026-11-09",
-                    "buildYear": 2005
                   },
                   {
                     "name": "한일유앤아이",
@@ -11656,15 +11656,15 @@
                 "gapEok": -0.477,
                 "gapPct": -11.9,
                 "complexCount": 28,
-                "transactionCount": 733,
+                "transactionCount": 735,
                 "latestDate": "2026-12-14",
                 "comparables": [
                   {
                     "name": "의정부역센트럴자이앤위브캐슬",
                     "legalDong": "의정부동",
                     "jibun": "724",
-                    "transactionCount": 122,
-                    "medianEok": 6.36,
+                    "transactionCount": 123,
+                    "medianEok": 6.37,
                     "latestDate": "2026-12-05",
                     "buildYear": 2022
                   },
@@ -11743,8 +11743,8 @@
                 "gapEok": -1.987,
                 "gapPct": -79.8,
                 "complexCount": 93,
-                "transactionCount": 1056,
-                "latestDate": "2026-12-14",
+                "transactionCount": 1063,
+                "latestDate": "2026-12-16",
                 "comparables": [
                   {
                     "name": "송산주공1단지",
@@ -11759,8 +11759,8 @@
                     "name": "금오주공그린빌3",
                     "legalDong": "금오동",
                     "jibun": "476-1",
-                    "transactionCount": 40,
-                    "medianEok": 2.805,
+                    "transactionCount": 41,
+                    "medianEok": 2.81,
                     "latestDate": "2026-12-08",
                     "buildYear": 2003
                   },
@@ -11801,6 +11801,15 @@
                     "buildYear": 1998
                   },
                   {
+                    "name": "산들마을(신안)",
+                    "legalDong": "민락동",
+                    "jibun": "691-1",
+                    "transactionCount": 29,
+                    "medianEok": 2.45,
+                    "latestDate": "2026-12-16",
+                    "buildYear": 1999
+                  },
+                  {
                     "name": "신곡주공4",
                     "legalDong": "신곡동",
                     "jibun": "754",
@@ -11808,15 +11817,6 @@
                     "medianEok": 2.425,
                     "latestDate": "2026-11-30",
                     "buildYear": 2001
-                  },
-                  {
-                    "name": "산들마을(신안)",
-                    "legalDong": "민락동",
-                    "jibun": "691-1",
-                    "transactionCount": 28,
-                    "medianEok": 2.44,
-                    "latestDate": "2026-11-04",
-                    "buildYear": 1999
                   }
                 ],
                 "note": "동일 시군구 내 유사 면적 거래군. 대상 단지의 실제 시세가 아닙니다."
@@ -11830,9 +11830,18 @@
                 "gapEok": -1.637,
                 "gapPct": -57.6,
                 "complexCount": 20,
-                "transactionCount": 129,
-                "latestDate": "2026-12-11",
+                "transactionCount": 130,
+                "latestDate": "2026-12-12",
                 "comparables": [
+                  {
+                    "name": "벽산블루밍",
+                    "legalDong": "금오동",
+                    "jibun": "453-1",
+                    "transactionCount": 16,
+                    "medianEok": 2.65,
+                    "latestDate": "2026-12-12",
+                    "buildYear": 2005
+                  },
                   {
                     "name": "녹양힐스테이트",
                     "legalDong": "녹양동",
@@ -11841,15 +11850,6 @@
                     "medianEok": 2.8,
                     "latestDate": "2026-10-12",
                     "buildYear": 2006
-                  },
-                  {
-                    "name": "벽산블루밍",
-                    "legalDong": "금오동",
-                    "jibun": "453-1",
-                    "transactionCount": 15,
-                    "medianEok": 2.65,
-                    "latestDate": "2026-11-09",
-                    "buildYear": 2005
                   },
                   {
                     "name": "한일유앤아이",
@@ -12013,14 +12013,14 @@
                 "gapEok": -2.4183,
                 "gapPct": -80.3,
                 "complexCount": 26,
-                "transactionCount": 135,
+                "transactionCount": 134,
                 "latestDate": "2026-12-10",
                 "comparables": [
                   {
                     "name": "장암현대2",
                     "legalDong": "신곡동",
                     "jibun": "724-2",
-                    "transactionCount": 19,
+                    "transactionCount": 18,
                     "medianEok": 3.5,
                     "latestDate": "2026-11-17",
                     "buildYear": 1998
@@ -12196,8 +12196,8 @@
                 "gapEok": -0.8081,
                 "gapPct": -15.1,
                 "complexCount": 34,
-                "transactionCount": 702,
-                "latestDate": "2026-12-12",
+                "transactionCount": 703,
+                "latestDate": "2026-12-15",
                 "comparables": [
                   {
                     "name": "호반베르디움1차",
@@ -12230,9 +12230,9 @@
                     "name": "대광로제비앙더퍼스트",
                     "legalDong": "산곡동",
                     "jibun": "676",
-                    "transactionCount": 35,
-                    "medianEok": 4.9,
-                    "latestDate": "2026-11-25",
+                    "transactionCount": 36,
+                    "medianEok": 4.91,
+                    "latestDate": "2026-12-15",
                     "buildYear": 2020
                   },
                   {
@@ -12278,12 +12278,12 @@
                 "cohort": "older",
                 "referenceEok": 3.47,
                 "lowEok": 2.7,
-                "highEok": 3.965,
+                "highEok": 3.98,
                 "saleEok": 6.1581,
                 "gapEok": -2.6881,
                 "gapPct": -77.5,
                 "complexCount": 96,
-                "transactionCount": 777,
+                "transactionCount": 778,
                 "latestDate": "2026-12-15",
                 "comparables": [
                   {
@@ -12308,18 +12308,18 @@
                     "name": "동아",
                     "legalDong": "장암동",
                     "jibun": "20",
-                    "transactionCount": 28,
-                    "medianEok": 3.965,
-                    "latestDate": "2026-11-28",
+                    "transactionCount": 29,
+                    "medianEok": 3.98,
+                    "latestDate": "2026-12-14",
                     "buildYear": 1997
                   },
                   {
                     "name": "신곡서해",
                     "legalDong": "신곡동",
                     "jibun": "353-43",
-                    "transactionCount": 27,
+                    "transactionCount": 28,
                     "medianEok": 3.0,
-                    "latestDate": "2026-10-28",
+                    "latestDate": "2026-12-15",
                     "buildYear": 1998
                   },
                   {
@@ -12370,9 +12370,18 @@
                 "gapEok": -2.4931,
                 "gapPct": -68.0,
                 "complexCount": 34,
-                "transactionCount": 374,
+                "transactionCount": 375,
                 "latestDate": "2026-12-15",
                 "comparables": [
+                  {
+                    "name": "녹양힐스테이트",
+                    "legalDong": "녹양동",
+                    "jibun": "355",
+                    "transactionCount": 27,
+                    "medianEok": 3.45,
+                    "latestDate": "2026-12-15",
+                    "buildYear": 2006
+                  },
                   {
                     "name": "금오2차신도브래뉴업",
                     "legalDong": "금오동",
@@ -12381,15 +12390,6 @@
                     "medianEok": 3.72,
                     "latestDate": "2026-11-29",
                     "buildYear": 2007
-                  },
-                  {
-                    "name": "녹양힐스테이트",
-                    "legalDong": "녹양동",
-                    "jibun": "355",
-                    "transactionCount": 26,
-                    "medianEok": 3.44,
-                    "latestDate": "2026-12-04",
-                    "buildYear": 2006
                   },
                   {
                     "name": "송산대우푸르지오",
@@ -12464,8 +12464,8 @@
           "gapEok": -0.8081,
           "gapPct": -15.1,
           "complexCount": 34,
-          "transactionCount": 702,
-          "latestDate": "2026-12-12",
+          "transactionCount": 703,
+          "latestDate": "2026-12-15",
           "comparables": [
             {
               "name": "호반베르디움1차",
@@ -12498,9 +12498,9 @@
               "name": "대광로제비앙더퍼스트",
               "legalDong": "산곡동",
               "jibun": "676",
-              "transactionCount": 35,
-              "medianEok": 4.9,
-              "latestDate": "2026-11-25",
+              "transactionCount": 36,
+              "medianEok": 4.91,
+              "latestDate": "2026-12-15",
               "buildYear": 2020
             },
             {
@@ -12544,7 +12544,7 @@
         },
         "candidateCount": 0,
         "evidenceCount": 12,
-        "transactionCount": 6112,
+        "transactionCount": 6134,
         "disclaimer": "거래군은 시군구 단위 탐색이며 입지·층·연식 차이를 완전히 반영하지 않습니다. 가격 차이는 예상 수익이 아닙니다."
       },
       "marketV49": {
@@ -12563,20 +12563,20 @@
                 "medianEok": 4.74,
                 "upperQuartileEok": 5.4,
                 "minEok": 3.3,
-                "maxEok": 6.36,
+                "maxEok": 6.37,
                 "saleEok": 4.4807,
                 "gapEok": 0.9193,
                 "gapPct": 17.0,
                 "complexCount": 13,
-                "transactionCount": 452,
+                "transactionCount": 453,
                 "latestDate": "2026-12-14",
                 "comparables": [
                   {
                     "name": "의정부역센트럴자이앤위브캐슬",
                     "legalDong": "의정부동",
                     "jibun": "724",
-                    "medianEok": 6.36,
-                    "count": 122,
+                    "medianEok": 6.37,
+                    "count": 123,
                     "latestDate": "2026-12-05",
                     "buildYear": 2022
                   },
@@ -12695,8 +12695,8 @@
                 "gapEok": -0.5807,
                 "gapPct": -14.9,
                 "complexCount": 19,
-                "transactionCount": 288,
-                "latestDate": "2026-12-12",
+                "transactionCount": 289,
+                "latestDate": "2026-12-14",
                 "comparables": [
                   {
                     "name": "의정부롯데캐슬골드파크1단지",
@@ -12711,9 +12711,9 @@
                     "name": "의정부롯데캐슬골드파크2단지",
                     "legalDong": "의정부동",
                     "jibun": "720",
-                    "medianEok": 4.66,
-                    "count": 22,
-                    "latestDate": "2026-12-05",
+                    "medianEok": 4.7,
+                    "count": 23,
+                    "latestDate": "2026-12-14",
                     "buildYear": 2018
                   },
                   {
@@ -12949,8 +12949,8 @@
                 "gapEok": -1.9807,
                 "gapPct": -79.2,
                 "complexCount": 95,
-                "transactionCount": 1074,
-                "latestDate": "2026-12-14",
+                "transactionCount": 1082,
+                "latestDate": "2026-12-16",
                 "comparables": [
                   {
                     "name": "신일유토빌",
@@ -13007,6 +13007,15 @@
                     "buildYear": 1995
                   },
                   {
+                    "name": "장암1차푸르지오",
+                    "legalDong": "장암동",
+                    "jibun": "37",
+                    "medianEok": 3.4375,
+                    "count": 4,
+                    "latestDate": "2026-11-07",
+                    "buildYear": 2004
+                  },
+                  {
                     "name": "한아름월드",
                     "legalDong": "호원동",
                     "jibun": "457",
@@ -13014,15 +13023,6 @@
                     "count": 9,
                     "latestDate": "2026-09-11",
                     "buildYear": 1998
-                  },
-                  {
-                    "name": "장암1차푸르지오",
-                    "legalDong": "장암동",
-                    "jibun": "37",
-                    "medianEok": 3.35,
-                    "count": 3,
-                    "latestDate": "2026-11-07",
-                    "buildYear": 2004
                   },
                   {
                     "name": "우성3",
@@ -13079,7 +13079,7 @@
                 "sourceLabel": "신축·준신축 단지별 거래 중 상위 25% 가격",
                 "confidence": "observed",
                 "importance": 91.8386,
-                "count": 452,
+                "count": 453,
                 "date": "2026-12-14",
                 "category": "apartment"
               }
@@ -13098,20 +13098,20 @@
                 "medianEok": 4.74,
                 "upperQuartileEok": 5.4,
                 "minEok": 3.3,
-                "maxEok": 6.36,
+                "maxEok": 6.37,
                 "saleEok": 4.477,
                 "gapEok": 0.923,
                 "gapPct": 17.1,
                 "complexCount": 13,
-                "transactionCount": 452,
+                "transactionCount": 453,
                 "latestDate": "2026-12-14",
                 "comparables": [
                   {
                     "name": "의정부역센트럴자이앤위브캐슬",
                     "legalDong": "의정부동",
                     "jibun": "724",
-                    "medianEok": 6.36,
-                    "count": 122,
+                    "medianEok": 6.37,
+                    "count": 123,
                     "latestDate": "2026-12-05",
                     "buildYear": 2022
                   },
@@ -13230,8 +13230,8 @@
                 "gapEok": -0.577,
                 "gapPct": -14.8,
                 "complexCount": 19,
-                "transactionCount": 288,
-                "latestDate": "2026-12-12",
+                "transactionCount": 289,
+                "latestDate": "2026-12-14",
                 "comparables": [
                   {
                     "name": "의정부롯데캐슬골드파크1단지",
@@ -13246,9 +13246,9 @@
                     "name": "의정부롯데캐슬골드파크2단지",
                     "legalDong": "의정부동",
                     "jibun": "720",
-                    "medianEok": 4.66,
-                    "count": 22,
-                    "latestDate": "2026-12-05",
+                    "medianEok": 4.7,
+                    "count": 23,
+                    "latestDate": "2026-12-14",
                     "buildYear": 2018
                   },
                   {
@@ -13484,8 +13484,8 @@
                 "gapEok": -1.977,
                 "gapPct": -79.1,
                 "complexCount": 95,
-                "transactionCount": 1074,
-                "latestDate": "2026-12-14",
+                "transactionCount": 1082,
+                "latestDate": "2026-12-16",
                 "comparables": [
                   {
                     "name": "신일유토빌",
@@ -13542,6 +13542,15 @@
                     "buildYear": 1995
                   },
                   {
+                    "name": "장암1차푸르지오",
+                    "legalDong": "장암동",
+                    "jibun": "37",
+                    "medianEok": 3.4375,
+                    "count": 4,
+                    "latestDate": "2026-11-07",
+                    "buildYear": 2004
+                  },
+                  {
                     "name": "한아름월드",
                     "legalDong": "호원동",
                     "jibun": "457",
@@ -13549,15 +13558,6 @@
                     "count": 9,
                     "latestDate": "2026-09-11",
                     "buildYear": 1998
-                  },
-                  {
-                    "name": "장암1차푸르지오",
-                    "legalDong": "장암동",
-                    "jibun": "37",
-                    "medianEok": 3.35,
-                    "count": 3,
-                    "latestDate": "2026-11-07",
-                    "buildYear": 2004
                   },
                   {
                     "name": "우성3",
@@ -13614,7 +13614,7 @@
                 "sourceLabel": "신축·준신축 단지별 거래 중 상위 25% 가격",
                 "confidence": "observed",
                 "importance": 91.846,
-                "count": 452,
+                "count": 453,
                 "date": "2026-12-14",
                 "category": "apartment"
               }
@@ -13965,7 +13965,7 @@
                 "gapEok": -2.4683,
                 "gapPct": -83.4,
                 "complexCount": 28,
-                "transactionCount": 137,
+                "transactionCount": 136,
                 "latestDate": "2026-12-10",
                 "comparables": [
                   {
@@ -14009,7 +14009,7 @@
                     "legalDong": "신곡동",
                     "jibun": "724-2",
                     "medianEok": 3.5,
-                    "count": 19,
+                    "count": 18,
                     "latestDate": "2026-11-17",
                     "buildYear": 1998
                   },
@@ -14246,8 +14246,8 @@
                 "gapEok": -0.7331,
                 "gapPct": -13.5,
                 "complexCount": 20,
-                "transactionCount": 454,
-                "latestDate": "2026-12-12",
+                "transactionCount": 455,
+                "latestDate": "2026-12-15",
                 "comparables": [
                   {
                     "name": "의정부롯데캐슬골드파크2단지",
@@ -14316,9 +14316,9 @@
                     "name": "대광로제비앙더퍼스트",
                     "legalDong": "산곡동",
                     "jibun": "676",
-                    "medianEok": 4.9,
-                    "count": 35,
-                    "latestDate": "2026-11-25",
+                    "medianEok": 4.91,
+                    "count": 36,
+                    "latestDate": "2026-12-15",
                     "buildYear": 2020
                   },
                   {
@@ -14373,7 +14373,7 @@
                 "gapEok": -2.6781,
                 "gapPct": -77.0,
                 "complexCount": 27,
-                "transactionCount": 307,
+                "transactionCount": 308,
                 "latestDate": "2026-12-15",
                 "comparables": [
                   {
@@ -14500,7 +14500,7 @@
                 "gapEok": -2.6731,
                 "gapPct": -76.7,
                 "complexCount": 102,
-                "transactionCount": 840,
+                "transactionCount": 841,
                 "latestDate": "2026-12-15",
                 "comparables": [
                   {
@@ -14830,7 +14830,7 @@
         "leadCount": 3,
         "comparisonCount": 16,
         "comparableTypes": 4,
-        "generatedAt": "2026-12-16",
+        "generatedAt": "2026-12-17",
         "note": "공식 매매 신고 거래 관측과 분양·입주권, 보도 가격을 구분한 사전 탐색 자료. 실제 현재 시세 및 수익 확정 아님."
       }
     },
@@ -14943,7 +14943,7 @@
           "202602",
           "202601"
         ],
-        "transactionCount": 5320,
+        "transactionCount": 5332,
         "candidateCount": 92,
         "candidateTransactions": [
           {
@@ -16068,8 +16068,50 @@
           }
         ],
         "displayLimit": 80,
-        "districtExplorationCount": 1891,
+        "districtExplorationCount": 1901,
         "districtExplorationTransactions": [
+          {
+            "apartment": "산들마을(신안)",
+            "legalDong": "민락동",
+            "exclusiveAreaSqm": 60.0,
+            "dealAmountManwon": 26000,
+            "dealDate": "2026-12-16",
+            "floor": "17",
+            "buildYear": "1999",
+            "jibun": "691-1",
+            "matchingTypes": [
+              "059.0000A",
+              "059.0000B"
+            ]
+          },
+          {
+            "apartment": "한국아파트",
+            "legalDong": "신곡동",
+            "exclusiveAreaSqm": 59.886,
+            "dealAmountManwon": 26000,
+            "dealDate": "2026-12-15",
+            "floor": "15",
+            "buildYear": "1999",
+            "jibun": "727-1",
+            "matchingTypes": [
+              "059.0000A",
+              "059.0000B"
+            ]
+          },
+          {
+            "apartment": "의정부롯데캐슬골드파크2단지",
+            "legalDong": "의정부동",
+            "exclusiveAreaSqm": 59.97,
+            "dealAmountManwon": 48700,
+            "dealDate": "2026-12-14",
+            "floor": "5",
+            "buildYear": "2018",
+            "jibun": "720",
+            "matchingTypes": [
+              "059.0000A",
+              "059.0000B"
+            ]
+          },
           {
             "apartment": "동아",
             "legalDong": "장암동",
@@ -16093,6 +16135,34 @@
             "floor": "1",
             "buildYear": "1999",
             "jibun": "376-7",
+            "matchingTypes": [
+              "059.0000A",
+              "059.0000B"
+            ]
+          },
+          {
+            "apartment": "주공그린빌4",
+            "legalDong": "신곡동",
+            "exclusiveAreaSqm": 59.06,
+            "dealAmountManwon": 28000,
+            "dealDate": "2026-12-12",
+            "floor": "18",
+            "buildYear": "2003",
+            "jibun": "755-1",
+            "matchingTypes": [
+              "059.0000A",
+              "059.0000B"
+            ]
+          },
+          {
+            "apartment": "벽산블루밍",
+            "legalDong": "금오동",
+            "exclusiveAreaSqm": 59.994,
+            "dealAmountManwon": 26000,
+            "dealDate": "2026-12-12",
+            "floor": "3",
+            "buildYear": "2005",
+            "jibun": "453-1",
             "matchingTypes": [
               "059.0000A",
               "059.0000B"
@@ -16419,76 +16489,6 @@
               "059.0000A",
               "059.0000B"
             ]
-          },
-          {
-            "apartment": "부성파인",
-            "legalDong": "의정부동",
-            "exclusiveAreaSqm": 57.8163,
-            "dealAmountManwon": 20950,
-            "dealDate": "2026-12-07",
-            "floor": "17",
-            "buildYear": "2018",
-            "jibun": "27-5",
-            "matchingTypes": [
-              "059.0000A",
-              "059.0000B"
-            ]
-          },
-          {
-            "apartment": "한주1",
-            "legalDong": "호원동",
-            "exclusiveAreaSqm": 59.93,
-            "dealAmountManwon": 28500,
-            "dealDate": "2026-12-07",
-            "floor": "2",
-            "buildYear": "1994",
-            "jibun": "436-1",
-            "matchingTypes": [
-              "059.0000A",
-              "059.0000B"
-            ]
-          },
-          {
-            "apartment": "호원두산",
-            "legalDong": "호원동",
-            "exclusiveAreaSqm": 59.9,
-            "dealAmountManwon": 22200,
-            "dealDate": "2026-12-07",
-            "floor": "13",
-            "buildYear": "1997",
-            "jibun": "347-1",
-            "matchingTypes": [
-              "059.0000A",
-              "059.0000B"
-            ]
-          },
-          {
-            "apartment": "신도2",
-            "legalDong": "의정부동",
-            "exclusiveAreaSqm": 59.94,
-            "dealAmountManwon": 24700,
-            "dealDate": "2026-12-06",
-            "floor": "3",
-            "buildYear": "1995",
-            "jibun": "396-1",
-            "matchingTypes": [
-              "059.0000A",
-              "059.0000B"
-            ]
-          },
-          {
-            "apartment": "의정부민락금강펜테리움아파트",
-            "legalDong": "낙양동",
-            "exclusiveAreaSqm": 60.8731,
-            "dealAmountManwon": 40200,
-            "dealDate": "2026-12-06",
-            "floor": "12",
-            "buildYear": "2016",
-            "jibun": "709",
-            "matchingTypes": [
-              "059.0000A",
-              "059.0000B"
-            ]
           }
         ],
         "typeStatistics": [
@@ -16513,12 +16513,12 @@
               "latestDate": "2026-12-12"
             },
             "districtExploration": {
-              "count": 1732,
+              "count": 1742,
               "apartmentCount": 136,
               "medianEok": 2.85,
               "minEok": 1.15,
               "maxEok": 7.0,
-              "latestDate": "2026-12-14"
+              "latestDate": "2026-12-16"
             },
             "evaluation": "review_only"
           },
@@ -16543,12 +16543,12 @@
               "latestDate": "2026-12-12"
             },
             "districtExploration": {
-              "count": 1732,
+              "count": 1742,
               "apartmentCount": 136,
               "medianEok": 2.85,
               "minEok": 1.15,
               "maxEok": 7.0,
-              "latestDate": "2026-12-14"
+              "latestDate": "2026-12-16"
             },
             "evaluation": "review_only"
           },
@@ -16952,10 +16952,10 @@
         "stage": "stage1_discovery",
         "isSpecialSupply": false,
         "phase": "accepting_or_ending",
-        "daysToDeadline": 2,
+        "daysToDeadline": 1,
         "deadlineSoon": true,
         "startSoon": false,
-        "daysToStart": -1,
+        "daysToStart": -2,
         "priority": "deadline",
         "label": "접수 마감 임박",
         "eligibilityVerified": false,
@@ -17131,7 +17131,7 @@
             "gapPct": -8.4,
             "grade": 2,
             "date": "2026-12-06",
-            "ageDays": 10,
+            "ageDays": 11,
             "count": 88,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -17149,7 +17149,7 @@
             "gapPct": -8.4,
             "grade": 2,
             "date": "2026-12-06",
-            "ageDays": 10,
+            "ageDays": 11,
             "count": 88,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -17167,7 +17167,7 @@
             "gapPct": -19.8,
             "grade": 2,
             "date": "2026-12-11",
-            "ageDays": 5,
+            "ageDays": 6,
             "count": 6,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -17185,7 +17185,7 @@
             "gapPct": -19.9,
             "grade": 2,
             "date": "2026-12-11",
-            "ageDays": 5,
+            "ageDays": 6,
             "count": 6,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -17219,7 +17219,7 @@
           "gapPct": -8.4,
           "grade": 2,
           "date": "2026-12-06",
-          "ageDays": 10,
+          "ageDays": 11,
           "count": 88,
           "notes": [
             "위치·거래 표본·단지 차이 검토 필요"
@@ -17306,15 +17306,15 @@
                 "gapEok": -0.4831,
                 "gapPct": -12.1,
                 "complexCount": 28,
-                "transactionCount": 733,
+                "transactionCount": 735,
                 "latestDate": "2026-12-14",
                 "comparables": [
                   {
                     "name": "의정부역센트럴자이앤위브캐슬",
                     "legalDong": "의정부동",
                     "jibun": "724",
-                    "transactionCount": 122,
-                    "medianEok": 6.36,
+                    "transactionCount": 123,
+                    "medianEok": 6.37,
                     "latestDate": "2026-12-05",
                     "buildYear": 2022
                   },
@@ -17393,8 +17393,8 @@
                 "gapEok": -1.9931,
                 "gapPct": -80.0,
                 "complexCount": 93,
-                "transactionCount": 1056,
-                "latestDate": "2026-12-14",
+                "transactionCount": 1063,
+                "latestDate": "2026-12-16",
                 "comparables": [
                   {
                     "name": "송산주공1단지",
@@ -17409,8 +17409,8 @@
                     "name": "금오주공그린빌3",
                     "legalDong": "금오동",
                     "jibun": "476-1",
-                    "transactionCount": 40,
-                    "medianEok": 2.805,
+                    "transactionCount": 41,
+                    "medianEok": 2.81,
                     "latestDate": "2026-12-08",
                     "buildYear": 2003
                   },
@@ -17451,6 +17451,15 @@
                     "buildYear": 1998
                   },
                   {
+                    "name": "산들마을(신안)",
+                    "legalDong": "민락동",
+                    "jibun": "691-1",
+                    "transactionCount": 29,
+                    "medianEok": 2.45,
+                    "latestDate": "2026-12-16",
+                    "buildYear": 1999
+                  },
+                  {
                     "name": "신곡주공4",
                     "legalDong": "신곡동",
                     "jibun": "754",
@@ -17458,15 +17467,6 @@
                     "medianEok": 2.425,
                     "latestDate": "2026-11-30",
                     "buildYear": 2001
-                  },
-                  {
-                    "name": "산들마을(신안)",
-                    "legalDong": "민락동",
-                    "jibun": "691-1",
-                    "transactionCount": 28,
-                    "medianEok": 2.44,
-                    "latestDate": "2026-11-04",
-                    "buildYear": 1999
                   }
                 ],
                 "note": "동일 시군구 내 유사 면적 거래군. 대상 단지의 실제 시세가 아닙니다."
@@ -17480,9 +17480,18 @@
                 "gapEok": -1.6431,
                 "gapPct": -57.9,
                 "complexCount": 20,
-                "transactionCount": 129,
-                "latestDate": "2026-12-11",
+                "transactionCount": 130,
+                "latestDate": "2026-12-12",
                 "comparables": [
+                  {
+                    "name": "벽산블루밍",
+                    "legalDong": "금오동",
+                    "jibun": "453-1",
+                    "transactionCount": 16,
+                    "medianEok": 2.65,
+                    "latestDate": "2026-12-12",
+                    "buildYear": 2005
+                  },
                   {
                     "name": "녹양힐스테이트",
                     "legalDong": "녹양동",
@@ -17491,15 +17500,6 @@
                     "medianEok": 2.8,
                     "latestDate": "2026-10-12",
                     "buildYear": 2006
-                  },
-                  {
-                    "name": "벽산블루밍",
-                    "legalDong": "금오동",
-                    "jibun": "453-1",
-                    "transactionCount": 15,
-                    "medianEok": 2.65,
-                    "latestDate": "2026-11-09",
-                    "buildYear": 2005
                   },
                   {
                     "name": "한일유앤아이",
@@ -17576,15 +17576,15 @@
                 "gapEok": -0.4794,
                 "gapPct": -12.0,
                 "complexCount": 28,
-                "transactionCount": 733,
+                "transactionCount": 735,
                 "latestDate": "2026-12-14",
                 "comparables": [
                   {
                     "name": "의정부역센트럴자이앤위브캐슬",
                     "legalDong": "의정부동",
                     "jibun": "724",
-                    "transactionCount": 122,
-                    "medianEok": 6.36,
+                    "transactionCount": 123,
+                    "medianEok": 6.37,
                     "latestDate": "2026-12-05",
                     "buildYear": 2022
                   },
@@ -17663,8 +17663,8 @@
                 "gapEok": -1.9894,
                 "gapPct": -79.9,
                 "complexCount": 93,
-                "transactionCount": 1056,
-                "latestDate": "2026-12-14",
+                "transactionCount": 1063,
+                "latestDate": "2026-12-16",
                 "comparables": [
                   {
                     "name": "송산주공1단지",
@@ -17679,8 +17679,8 @@
                     "name": "금오주공그린빌3",
                     "legalDong": "금오동",
                     "jibun": "476-1",
-                    "transactionCount": 40,
-                    "medianEok": 2.805,
+                    "transactionCount": 41,
+                    "medianEok": 2.81,
                     "latestDate": "2026-12-08",
                     "buildYear": 2003
                   },
@@ -17721,6 +17721,15 @@
                     "buildYear": 1998
                   },
                   {
+                    "name": "산들마을(신안)",
+                    "legalDong": "민락동",
+                    "jibun": "691-1",
+                    "transactionCount": 29,
+                    "medianEok": 2.45,
+                    "latestDate": "2026-12-16",
+                    "buildYear": 1999
+                  },
+                  {
                     "name": "신곡주공4",
                     "legalDong": "신곡동",
                     "jibun": "754",
@@ -17728,15 +17737,6 @@
                     "medianEok": 2.425,
                     "latestDate": "2026-11-30",
                     "buildYear": 2001
-                  },
-                  {
-                    "name": "산들마을(신안)",
-                    "legalDong": "민락동",
-                    "jibun": "691-1",
-                    "transactionCount": 28,
-                    "medianEok": 2.44,
-                    "latestDate": "2026-11-04",
-                    "buildYear": 1999
                   }
                 ],
                 "note": "동일 시군구 내 유사 면적 거래군. 대상 단지의 실제 시세가 아닙니다."
@@ -17750,9 +17750,18 @@
                 "gapEok": -1.6394,
                 "gapPct": -57.7,
                 "complexCount": 20,
-                "transactionCount": 129,
-                "latestDate": "2026-12-11",
+                "transactionCount": 130,
+                "latestDate": "2026-12-12",
                 "comparables": [
+                  {
+                    "name": "벽산블루밍",
+                    "legalDong": "금오동",
+                    "jibun": "453-1",
+                    "transactionCount": 16,
+                    "medianEok": 2.65,
+                    "latestDate": "2026-12-12",
+                    "buildYear": 2005
+                  },
                   {
                     "name": "녹양힐스테이트",
                     "legalDong": "녹양동",
@@ -17761,15 +17770,6 @@
                     "medianEok": 2.8,
                     "latestDate": "2026-10-12",
                     "buildYear": 2006
-                  },
-                  {
-                    "name": "벽산블루밍",
-                    "legalDong": "금오동",
-                    "jibun": "453-1",
-                    "transactionCount": 15,
-                    "medianEok": 2.65,
-                    "latestDate": "2026-11-09",
-                    "buildYear": 2005
                   },
                   {
                     "name": "한일유앤아이",
@@ -17846,8 +17846,8 @@
                 "gapEok": -0.6602,
                 "gapPct": -12.5,
                 "complexCount": 38,
-                "transactionCount": 728,
-                "latestDate": "2026-12-12",
+                "transactionCount": 729,
+                "latestDate": "2026-12-15",
                 "comparables": [
                   {
                     "name": "호반베르디움1차",
@@ -17889,9 +17889,9 @@
                     "name": "대광로제비앙더퍼스트",
                     "legalDong": "산곡동",
                     "jibun": "676",
-                    "transactionCount": 35,
-                    "medianEok": 4.9,
-                    "latestDate": "2026-11-25",
+                    "transactionCount": 36,
+                    "medianEok": 4.91,
+                    "latestDate": "2026-12-15",
                     "buildYear": 2020
                   },
                   {
@@ -17928,12 +17928,12 @@
                 "cohort": "older",
                 "referenceEok": 3.47,
                 "lowEok": 2.7,
-                "highEok": 3.965,
+                "highEok": 3.98,
                 "saleEok": 5.9352,
                 "gapEok": -2.4652,
                 "gapPct": -71.0,
                 "complexCount": 96,
-                "transactionCount": 793,
+                "transactionCount": 794,
                 "latestDate": "2026-12-15",
                 "comparables": [
                   {
@@ -17958,18 +17958,18 @@
                     "name": "동아",
                     "legalDong": "장암동",
                     "jibun": "20",
-                    "transactionCount": 28,
-                    "medianEok": 3.965,
-                    "latestDate": "2026-11-28",
+                    "transactionCount": 29,
+                    "medianEok": 3.98,
+                    "latestDate": "2026-12-14",
                     "buildYear": 1997
                   },
                   {
                     "name": "신곡서해",
                     "legalDong": "신곡동",
                     "jibun": "353-43",
-                    "transactionCount": 27,
+                    "transactionCount": 28,
                     "medianEok": 3.0,
-                    "latestDate": "2026-10-28",
+                    "latestDate": "2026-12-15",
                     "buildYear": 1998
                   },
                   {
@@ -18020,9 +18020,18 @@
                 "gapEok": -2.2702,
                 "gapPct": -61.9,
                 "complexCount": 34,
-                "transactionCount": 381,
+                "transactionCount": 382,
                 "latestDate": "2026-12-15",
                 "comparables": [
+                  {
+                    "name": "녹양힐스테이트",
+                    "legalDong": "녹양동",
+                    "jibun": "355",
+                    "transactionCount": 27,
+                    "medianEok": 3.45,
+                    "latestDate": "2026-12-15",
+                    "buildYear": 2006
+                  },
                   {
                     "name": "금오2차신도브래뉴업",
                     "legalDong": "금오동",
@@ -18031,15 +18040,6 @@
                     "medianEok": 3.72,
                     "latestDate": "2026-11-29",
                     "buildYear": 2007
-                  },
-                  {
-                    "name": "녹양힐스테이트",
-                    "legalDong": "녹양동",
-                    "jibun": "355",
-                    "transactionCount": 26,
-                    "medianEok": 3.44,
-                    "latestDate": "2026-12-04",
-                    "buildYear": 2006
                   },
                   {
                     "name": "송산대우푸르지오",
@@ -18116,8 +18116,8 @@
                 "gapEok": -0.6624,
                 "gapPct": -12.6,
                 "complexCount": 38,
-                "transactionCount": 728,
-                "latestDate": "2026-12-12",
+                "transactionCount": 729,
+                "latestDate": "2026-12-15",
                 "comparables": [
                   {
                     "name": "호반베르디움1차",
@@ -18159,9 +18159,9 @@
                     "name": "대광로제비앙더퍼스트",
                     "legalDong": "산곡동",
                     "jibun": "676",
-                    "transactionCount": 35,
-                    "medianEok": 4.9,
-                    "latestDate": "2026-11-25",
+                    "transactionCount": 36,
+                    "medianEok": 4.91,
+                    "latestDate": "2026-12-15",
                     "buildYear": 2020
                   },
                   {
@@ -18198,12 +18198,12 @@
                 "cohort": "older",
                 "referenceEok": 3.47,
                 "lowEok": 2.7,
-                "highEok": 3.965,
+                "highEok": 3.98,
                 "saleEok": 5.9374,
                 "gapEok": -2.4674,
                 "gapPct": -71.1,
                 "complexCount": 96,
-                "transactionCount": 793,
+                "transactionCount": 794,
                 "latestDate": "2026-12-15",
                 "comparables": [
                   {
@@ -18228,18 +18228,18 @@
                     "name": "동아",
                     "legalDong": "장암동",
                     "jibun": "20",
-                    "transactionCount": 28,
-                    "medianEok": 3.965,
-                    "latestDate": "2026-11-28",
+                    "transactionCount": 29,
+                    "medianEok": 3.98,
+                    "latestDate": "2026-12-14",
                     "buildYear": 1997
                   },
                   {
                     "name": "신곡서해",
                     "legalDong": "신곡동",
                     "jibun": "353-43",
-                    "transactionCount": 27,
+                    "transactionCount": 28,
                     "medianEok": 3.0,
-                    "latestDate": "2026-10-28",
+                    "latestDate": "2026-12-15",
                     "buildYear": 1998
                   },
                   {
@@ -18290,9 +18290,18 @@
                 "gapEok": -2.2724,
                 "gapPct": -62.0,
                 "complexCount": 34,
-                "transactionCount": 381,
+                "transactionCount": 382,
                 "latestDate": "2026-12-15",
                 "comparables": [
+                  {
+                    "name": "녹양힐스테이트",
+                    "legalDong": "녹양동",
+                    "jibun": "355",
+                    "transactionCount": 27,
+                    "medianEok": 3.45,
+                    "latestDate": "2026-12-15",
+                    "buildYear": 2006
+                  },
                   {
                     "name": "금오2차신도브래뉴업",
                     "legalDong": "금오동",
@@ -18301,15 +18310,6 @@
                     "medianEok": 3.72,
                     "latestDate": "2026-11-29",
                     "buildYear": 2007
-                  },
-                  {
-                    "name": "녹양힐스테이트",
-                    "legalDong": "녹양동",
-                    "jibun": "355",
-                    "transactionCount": 26,
-                    "medianEok": 3.44,
-                    "latestDate": "2026-12-04",
-                    "buildYear": 2006
                   },
                   {
                     "name": "송산대우푸르지오",
@@ -18384,8 +18384,8 @@
           "gapEok": -0.6602,
           "gapPct": -12.5,
           "complexCount": 38,
-          "transactionCount": 728,
-          "latestDate": "2026-12-12",
+          "transactionCount": 729,
+          "latestDate": "2026-12-15",
           "comparables": [
             {
               "name": "호반베르디움1차",
@@ -18427,9 +18427,9 @@
               "name": "대광로제비앙더퍼스트",
               "legalDong": "산곡동",
               "jibun": "676",
-              "transactionCount": 35,
-              "medianEok": 4.9,
-              "latestDate": "2026-11-25",
+              "transactionCount": 36,
+              "medianEok": 4.91,
+              "latestDate": "2026-12-15",
               "buildYear": 2020
             },
             {
@@ -18464,7 +18464,7 @@
         },
         "candidateCount": 0,
         "evidenceCount": 12,
-        "transactionCount": 7640,
+        "transactionCount": 7666,
         "disclaimer": "거래군은 시군구 단위 탐색이며 입지·층·연식 차이를 완전히 반영하지 않습니다. 가격 차이는 예상 수익이 아닙니다."
       },
       "marketV49": {
@@ -18483,20 +18483,20 @@
                 "medianEok": 4.74,
                 "upperQuartileEok": 5.4,
                 "minEok": 3.3,
-                "maxEok": 6.36,
+                "maxEok": 6.37,
                 "saleEok": 4.4831,
                 "gapEok": 0.9169,
                 "gapPct": 17.0,
                 "complexCount": 13,
-                "transactionCount": 452,
+                "transactionCount": 453,
                 "latestDate": "2026-12-14",
                 "comparables": [
                   {
                     "name": "의정부역센트럴자이앤위브캐슬",
                     "legalDong": "의정부동",
                     "jibun": "724",
-                    "medianEok": 6.36,
-                    "count": 122,
+                    "medianEok": 6.37,
+                    "count": 123,
                     "latestDate": "2026-12-05",
                     "buildYear": 2022
                   },
@@ -18615,8 +18615,8 @@
                 "gapEok": -0.5831,
                 "gapPct": -15.0,
                 "complexCount": 19,
-                "transactionCount": 288,
-                "latestDate": "2026-12-12",
+                "transactionCount": 289,
+                "latestDate": "2026-12-14",
                 "comparables": [
                   {
                     "name": "의정부롯데캐슬골드파크1단지",
@@ -18631,9 +18631,9 @@
                     "name": "의정부롯데캐슬골드파크2단지",
                     "legalDong": "의정부동",
                     "jibun": "720",
-                    "medianEok": 4.66,
-                    "count": 22,
-                    "latestDate": "2026-12-05",
+                    "medianEok": 4.7,
+                    "count": 23,
+                    "latestDate": "2026-12-14",
                     "buildYear": 2018
                   },
                   {
@@ -18869,8 +18869,8 @@
                 "gapEok": -1.9831,
                 "gapPct": -79.3,
                 "complexCount": 95,
-                "transactionCount": 1074,
-                "latestDate": "2026-12-14",
+                "transactionCount": 1082,
+                "latestDate": "2026-12-16",
                 "comparables": [
                   {
                     "name": "신일유토빌",
@@ -18927,6 +18927,15 @@
                     "buildYear": 1995
                   },
                   {
+                    "name": "장암1차푸르지오",
+                    "legalDong": "장암동",
+                    "jibun": "37",
+                    "medianEok": 3.4375,
+                    "count": 4,
+                    "latestDate": "2026-11-07",
+                    "buildYear": 2004
+                  },
+                  {
                     "name": "한아름월드",
                     "legalDong": "호원동",
                     "jibun": "457",
@@ -18934,15 +18943,6 @@
                     "count": 9,
                     "latestDate": "2026-09-11",
                     "buildYear": 1998
-                  },
-                  {
-                    "name": "장암1차푸르지오",
-                    "legalDong": "장암동",
-                    "jibun": "37",
-                    "medianEok": 3.35,
-                    "count": 3,
-                    "latestDate": "2026-11-07",
-                    "buildYear": 2004
                   },
                   {
                     "name": "우성3",
@@ -18999,7 +18999,7 @@
                 "sourceLabel": "신축·준신축 단지별 거래 중 상위 25% 가격",
                 "confidence": "observed",
                 "importance": 91.8338,
-                "count": 452,
+                "count": 453,
                 "date": "2026-12-14",
                 "category": "apartment"
               }
@@ -19018,20 +19018,20 @@
                 "medianEok": 4.74,
                 "upperQuartileEok": 5.4,
                 "minEok": 3.3,
-                "maxEok": 6.36,
+                "maxEok": 6.37,
                 "saleEok": 4.4794,
                 "gapEok": 0.9206,
                 "gapPct": 17.0,
                 "complexCount": 13,
-                "transactionCount": 452,
+                "transactionCount": 453,
                 "latestDate": "2026-12-14",
                 "comparables": [
                   {
                     "name": "의정부역센트럴자이앤위브캐슬",
                     "legalDong": "의정부동",
                     "jibun": "724",
-                    "medianEok": 6.36,
-                    "count": 122,
+                    "medianEok": 6.37,
+                    "count": 123,
                     "latestDate": "2026-12-05",
                     "buildYear": 2022
                   },
@@ -19150,8 +19150,8 @@
                 "gapEok": -0.5794,
                 "gapPct": -14.9,
                 "complexCount": 19,
-                "transactionCount": 288,
-                "latestDate": "2026-12-12",
+                "transactionCount": 289,
+                "latestDate": "2026-12-14",
                 "comparables": [
                   {
                     "name": "의정부롯데캐슬골드파크1단지",
@@ -19166,9 +19166,9 @@
                     "name": "의정부롯데캐슬골드파크2단지",
                     "legalDong": "의정부동",
                     "jibun": "720",
-                    "medianEok": 4.66,
-                    "count": 22,
-                    "latestDate": "2026-12-05",
+                    "medianEok": 4.7,
+                    "count": 23,
+                    "latestDate": "2026-12-14",
                     "buildYear": 2018
                   },
                   {
@@ -19404,8 +19404,8 @@
                 "gapEok": -1.9794,
                 "gapPct": -79.2,
                 "complexCount": 95,
-                "transactionCount": 1074,
-                "latestDate": "2026-12-14",
+                "transactionCount": 1082,
+                "latestDate": "2026-12-16",
                 "comparables": [
                   {
                     "name": "신일유토빌",
@@ -19462,6 +19462,15 @@
                     "buildYear": 1995
                   },
                   {
+                    "name": "장암1차푸르지오",
+                    "legalDong": "장암동",
+                    "jibun": "37",
+                    "medianEok": 3.4375,
+                    "count": 4,
+                    "latestDate": "2026-11-07",
+                    "buildYear": 2004
+                  },
+                  {
                     "name": "한아름월드",
                     "legalDong": "호원동",
                     "jibun": "457",
@@ -19469,15 +19478,6 @@
                     "count": 9,
                     "latestDate": "2026-09-11",
                     "buildYear": 1998
-                  },
-                  {
-                    "name": "장암1차푸르지오",
-                    "legalDong": "장암동",
-                    "jibun": "37",
-                    "medianEok": 3.35,
-                    "count": 3,
-                    "latestDate": "2026-11-07",
-                    "buildYear": 2004
                   },
                   {
                     "name": "우성3",
@@ -19534,7 +19534,7 @@
                 "sourceLabel": "신축·준신축 단지별 거래 중 상위 25% 가격",
                 "confidence": "observed",
                 "importance": 91.8412,
-                "count": 452,
+                "count": 453,
                 "date": "2026-12-14",
                 "category": "apartment"
               }
@@ -19676,17 +19676,17 @@
               },
               {
                 "cohort": "recent_6_12",
-                "referenceEok": 4.95,
+                "referenceEok": 4.955,
                 "medianEok": 4.5,
-                "upperQuartileEok": 4.95,
+                "upperQuartileEok": 4.955,
                 "minEok": 2.8,
                 "maxEok": 5.875,
                 "saleEok": 5.9352,
-                "gapEok": -0.9852,
-                "gapPct": -19.9,
+                "gapEok": -0.9802,
+                "gapPct": -19.8,
                 "complexCount": 23,
-                "transactionCount": 539,
-                "latestDate": "2026-12-12",
+                "transactionCount": 540,
+                "latestDate": "2026-12-15",
                 "comparables": [
                   {
                     "name": "의정부롯데캐슬골드파크2단지",
@@ -19746,9 +19746,9 @@
                     "name": "대광로제비앙더퍼스트",
                     "legalDong": "산곡동",
                     "jibun": "676",
-                    "medianEok": 4.9,
-                    "count": 35,
-                    "latestDate": "2026-11-25",
+                    "medianEok": 4.91,
+                    "count": 36,
+                    "latestDate": "2026-12-15",
                     "buildYear": 2020
                   },
                   {
@@ -19812,7 +19812,7 @@
                 "gapEok": -2.4552,
                 "gapPct": -70.6,
                 "complexCount": 27,
-                "transactionCount": 323,
+                "transactionCount": 324,
                 "latestDate": "2026-12-15",
                 "comparables": [
                   {
@@ -19939,7 +19939,7 @@
                 "gapEok": -2.4652,
                 "gapPct": -71.0,
                 "complexCount": 102,
-                "transactionCount": 877,
+                "transactionCount": 878,
                 "latestDate": "2026-12-15",
                 "comparables": [
                   {
@@ -20211,17 +20211,17 @@
               },
               {
                 "cohort": "recent_6_12",
-                "referenceEok": 4.95,
+                "referenceEok": 4.955,
                 "medianEok": 4.5,
-                "upperQuartileEok": 4.95,
+                "upperQuartileEok": 4.955,
                 "minEok": 2.8,
                 "maxEok": 5.875,
                 "saleEok": 5.9374,
-                "gapEok": -0.9874,
-                "gapPct": -19.9,
+                "gapEok": -0.9824,
+                "gapPct": -19.8,
                 "complexCount": 23,
-                "transactionCount": 539,
-                "latestDate": "2026-12-12",
+                "transactionCount": 540,
+                "latestDate": "2026-12-15",
                 "comparables": [
                   {
                     "name": "의정부롯데캐슬골드파크2단지",
@@ -20281,9 +20281,9 @@
                     "name": "대광로제비앙더퍼스트",
                     "legalDong": "산곡동",
                     "jibun": "676",
-                    "medianEok": 4.9,
-                    "count": 35,
-                    "latestDate": "2026-11-25",
+                    "medianEok": 4.91,
+                    "count": 36,
+                    "latestDate": "2026-12-15",
                     "buildYear": 2020
                   },
                   {
@@ -20347,7 +20347,7 @@
                 "gapEok": -2.4574,
                 "gapPct": -70.6,
                 "complexCount": 27,
-                "transactionCount": 323,
+                "transactionCount": 324,
                 "latestDate": "2026-12-15",
                 "comparables": [
                   {
@@ -20474,7 +20474,7 @@
                 "gapEok": -2.4674,
                 "gapPct": -71.1,
                 "complexCount": 102,
-                "transactionCount": 877,
+                "transactionCount": 878,
                 "latestDate": "2026-12-15",
                 "comparables": [
                   {
@@ -20622,7 +20622,7 @@
           "sourceLabel": "신축·준신축 단지별 거래 중 상위 25% 가격",
           "confidence": "observed",
           "importance": 91.8412,
-          "count": 452,
+          "count": 453,
           "date": "2026-12-14",
           "category": "apartment"
         },
@@ -20733,7 +20733,7 @@
           "cohort": "new_0_5",
           "category": "apartment",
           "source": "new_0_5",
-          "transactionCount": 452,
+          "transactionCount": 453,
           "complexCount": 13,
           "latestDate": "2026-12-14",
           "comparables": [
@@ -20741,8 +20741,8 @@
               "name": "의정부역센트럴자이앤위브캐슬",
               "legalDong": "의정부동",
               "jibun": "724",
-              "medianEok": 6.36,
-              "count": 122,
+              "medianEok": 6.37,
+              "count": 123,
               "latestDate": "2026-12-05",
               "buildYear": 2022
             },
@@ -20819,7 +20819,7 @@
         "leadCount": 4,
         "comparisonCount": 16,
         "comparableTypes": 4,
-        "generatedAt": "2026-12-16",
+        "generatedAt": "2026-12-17",
         "note": "공식 매매 신고 거래 관측과 분양·입주권, 보도 가격을 구분한 사전 탐색 자료. 실제 현재 시세 및 수익 확정 아님."
       }
     },
@@ -20953,7 +20953,7 @@
           "202602",
           "202601"
         ],
-        "transactionCount": 1627,
+        "transactionCount": 1625,
         "candidateCount": 319,
         "candidateTransactions": [
           {
@@ -23306,10 +23306,10 @@
         "stage": "stage1_discovery",
         "isSpecialSupply": false,
         "phase": "upcoming",
-        "daysToDeadline": 8,
+        "daysToDeadline": 7,
         "deadlineSoon": false,
         "startSoon": false,
-        "daysToStart": 5,
+        "daysToStart": 4,
         "priority": "ordinary_notice",
         "label": "일반 공고 포착",
         "eligibilityVerified": false,
@@ -23651,7 +23651,7 @@
             "gapPct": -8.4,
             "grade": 2,
             "date": "2026-12-05",
-            "ageDays": 11,
+            "ageDays": 12,
             "count": 220,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -23669,7 +23669,7 @@
             "gapPct": -11.2,
             "grade": 2,
             "date": "2026-12-04",
-            "ageDays": 12,
+            "ageDays": 13,
             "count": 73,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -23687,7 +23687,7 @@
             "gapPct": -13.5,
             "grade": 2,
             "date": "2026-12-04",
-            "ageDays": 12,
+            "ageDays": 13,
             "count": 73,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -23705,7 +23705,7 @@
             "gapPct": 0.5,
             "grade": 2,
             "date": "2026-11-03",
-            "ageDays": 43,
+            "ageDays": 44,
             "count": 45,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -23723,7 +23723,7 @@
             "gapPct": -1.0,
             "grade": 2,
             "date": "2026-11-03",
-            "ageDays": 43,
+            "ageDays": 44,
             "count": 45,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -23757,7 +23757,7 @@
           "gapPct": -8.4,
           "grade": 2,
           "date": "2026-12-05",
-          "ageDays": 11,
+          "ageDays": 12,
           "count": 220,
           "notes": [
             "위치·거래 표본·단지 차이 검토 필요"
@@ -24304,13 +24304,13 @@
               {
                 "cohort": "established_2005",
                 "referenceEok": 8.0,
-                "lowEok": 4.6175,
+                "lowEok": 5.035,
                 "highEok": 9.7,
                 "saleEok": 11.631,
                 "gapEok": -3.631,
                 "gapPct": -45.4,
                 "complexCount": 8,
-                "transactionCount": 56,
+                "transactionCount": 55,
                 "latestDate": "2026-11-28",
                 "comparables": [
                   {
@@ -24371,9 +24371,9 @@
                     "name": "로그인한진",
                     "legalDong": "성남동",
                     "jibun": "4859",
-                    "transactionCount": 2,
-                    "medianEok": 4.6175,
-                    "latestDate": "2026-10-09",
+                    "transactionCount": 1,
+                    "medianEok": 5.035,
+                    "latestDate": "2026-03-02",
                     "buildYear": 2007
                   },
                   {
@@ -24574,13 +24574,13 @@
               {
                 "cohort": "established_2005",
                 "referenceEok": 7.125,
-                "lowEok": 5.425,
+                "lowEok": 5.5,
                 "highEok": 8.8,
                 "saleEok": 12.927,
                 "gapEok": -5.802,
                 "gapPct": -81.4,
                 "complexCount": 8,
-                "transactionCount": 32,
+                "transactionCount": 31,
                 "latestDate": "2026-11-21",
                 "comparables": [
                   {
@@ -24602,21 +24602,21 @@
                     "buildYear": 2010
                   },
                   {
-                    "name": "신동아파밀리에",
-                    "legalDong": "성남동",
-                    "jibun": "2396",
-                    "transactionCount": 6,
-                    "medianEok": 5.425,
-                    "latestDate": "2026-11-21",
-                    "buildYear": 2005
-                  },
-                  {
                     "name": "한빛스위티",
                     "legalDong": "성남동",
                     "jibun": "4031",
                     "transactionCount": 5,
                     "medianEok": 5.65,
                     "latestDate": "2026-10-17",
+                    "buildYear": 2005
+                  },
+                  {
+                    "name": "신동아파밀리에",
+                    "legalDong": "성남동",
+                    "jibun": "2396",
+                    "transactionCount": 5,
+                    "medianEok": 5.5,
+                    "latestDate": "2026-11-21",
                     "buildYear": 2005
                   },
                   {
@@ -24844,13 +24844,13 @@
               {
                 "cohort": "established_2005",
                 "referenceEok": 7.125,
-                "lowEok": 5.425,
+                "lowEok": 5.5,
                 "highEok": 8.8,
                 "saleEok": 12.67,
                 "gapEok": -5.545,
                 "gapPct": -77.8,
                 "complexCount": 8,
-                "transactionCount": 32,
+                "transactionCount": 31,
                 "latestDate": "2026-11-21",
                 "comparables": [
                   {
@@ -24872,21 +24872,21 @@
                     "buildYear": 2010
                   },
                   {
-                    "name": "신동아파밀리에",
-                    "legalDong": "성남동",
-                    "jibun": "2396",
-                    "transactionCount": 6,
-                    "medianEok": 5.425,
-                    "latestDate": "2026-11-21",
-                    "buildYear": 2005
-                  },
-                  {
                     "name": "한빛스위티",
                     "legalDong": "성남동",
                     "jibun": "4031",
                     "transactionCount": 5,
                     "medianEok": 5.65,
                     "latestDate": "2026-10-17",
+                    "buildYear": 2005
+                  },
+                  {
+                    "name": "신동아파밀리에",
+                    "legalDong": "성남동",
+                    "jibun": "2396",
+                    "transactionCount": 5,
+                    "medianEok": 5.5,
+                    "latestDate": "2026-11-21",
                     "buildYear": 2005
                   },
                   {
@@ -25603,7 +25603,7 @@
         },
         "candidateCount": 0,
         "evidenceCount": 17,
-        "transactionCount": 1634,
+        "transactionCount": 1631,
         "disclaimer": "거래군은 시군구 단위 탐색이며 입지·층·연식 차이를 완전히 반영하지 않습니다. 가격 차이는 예상 수익이 아닙니다."
       },
       "marketV49": {
@@ -25787,13 +25787,13 @@
                 "referenceEok": 8.0,
                 "medianEok": 8.0,
                 "upperQuartileEok": 9.3375,
-                "minEok": 4.6175,
+                "minEok": 5.035,
                 "maxEok": 10.8,
                 "saleEok": 11.631,
                 "gapEok": -3.631,
                 "gapPct": -45.4,
                 "complexCount": 6,
-                "transactionCount": 43,
+                "transactionCount": 42,
                 "latestDate": "2026-11-28",
                 "comparables": [
                   {
@@ -25845,9 +25845,9 @@
                     "name": "로그인한진",
                     "legalDong": "성남동",
                     "jibun": "4859",
-                    "medianEok": 4.6175,
-                    "count": 2,
-                    "latestDate": "2026-10-09",
+                    "medianEok": 5.035,
+                    "count": 1,
+                    "latestDate": "2026-03-02",
                     "buildYear": 2007
                   }
                 ],
@@ -26188,7 +26188,7 @@
                 "gapEok": -7.727,
                 "gapPct": -148.6,
                 "complexCount": 15,
-                "transactionCount": 58,
+                "transactionCount": 57,
                 "latestDate": "2026-11-21",
                 "comparables": [
                   {
@@ -26240,8 +26240,8 @@
                     "name": "신동아파밀리에",
                     "legalDong": "성남동",
                     "jibun": "2396",
-                    "medianEok": 5.425,
-                    "count": 6,
+                    "medianEok": 5.5,
+                    "count": 5,
                     "latestDate": "2026-11-21",
                     "buildYear": 2005
                   },
@@ -26510,7 +26510,7 @@
                 "gapEok": -7.47,
                 "gapPct": -143.7,
                 "complexCount": 15,
-                "transactionCount": 58,
+                "transactionCount": 57,
                 "latestDate": "2026-11-21",
                 "comparables": [
                   {
@@ -26562,8 +26562,8 @@
                     "name": "신동아파밀리에",
                     "legalDong": "성남동",
                     "jibun": "2396",
-                    "medianEok": 5.425,
-                    "count": 6,
+                    "medianEok": 5.5,
+                    "count": 5,
                     "latestDate": "2026-11-21",
                     "buildYear": 2005
                   },
@@ -27558,7 +27558,7 @@
         "leadCount": 0,
         "comparisonCount": 22,
         "comparableTypes": 6,
-        "generatedAt": "2026-12-16",
+        "generatedAt": "2026-12-17",
         "note": "공식 매매 신고 거래 관측과 분양·입주권, 보도 가격을 구분한 사전 탐색 자료. 실제 현재 시세 및 수익 확정 아님."
       }
     },
@@ -27664,7 +27664,7 @@
           "202602",
           "202601"
         ],
-        "transactionCount": 5708,
+        "transactionCount": 5718,
         "candidateCount": 164,
         "candidateTransactions": [
           {
@@ -28709,17 +28709,17 @@
           }
         ],
         "displayLimit": 80,
-        "districtExplorationCount": 1747,
+        "districtExplorationCount": 1746,
         "districtExplorationTransactions": [
           {
-            "apartment": "월곶동유호NPLUSVILLE",
-            "legalDong": "월곶동",
-            "exclusiveAreaSqm": 59.1825,
-            "dealAmountManwon": 12000,
-            "dealDate": "2026-12-15",
+            "apartment": "숲속마을",
+            "legalDong": "장곡동",
+            "exclusiveAreaSqm": 59.965,
+            "dealAmountManwon": 25500,
+            "dealDate": "2026-12-16",
             "floor": "10",
-            "buildYear": "2004",
-            "jibun": "1006-3",
+            "buildYear": "1999",
+            "jibun": "806",
             "matchingTypes": [
               "059.0050B"
             ]
@@ -29124,7 +29124,7 @@
               "latestDate": null
             },
             "districtExploration": {
-              "count": 69,
+              "count": 68,
               "apartmentCount": 10,
               "medianEok": 1.85,
               "minEok": 0.66,
@@ -29189,7 +29189,7 @@
               "medianEok": 2.7,
               "minEok": 1.0,
               "maxEok": 6.35,
-              "latestDate": "2026-12-15"
+              "latestDate": "2026-12-16"
             },
             "evaluation": "review_only"
           }
@@ -29452,10 +29452,10 @@
         "stage": "stage1_discovery",
         "isSpecialSupply": false,
         "phase": "upcoming",
-        "daysToDeadline": 6,
+        "daysToDeadline": 5,
         "deadlineSoon": false,
         "startSoon": false,
-        "daysToStart": 5,
+        "daysToStart": 4,
         "priority": "ordinary_notice",
         "label": "일반 공고 포착",
         "eligibilityVerified": false,
@@ -29614,7 +29614,7 @@
             "gapPct": 20.1,
             "grade": 2,
             "date": "2026-11-30",
-            "ageDays": 16,
+            "ageDays": 17,
             "count": 62,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -29632,7 +29632,7 @@
             "gapPct": -80.2,
             "grade": 2,
             "date": "2026-11-02",
-            "ageDays": 44,
+            "ageDays": 45,
             "count": 4,
             "notes": [
               "위치·거래 표본·단지 차이 검토 필요"
@@ -29666,7 +29666,7 @@
           "gapPct": 20.1,
           "grade": 2,
           "date": "2026-11-30",
-          "ageDays": 16,
+          "ageDays": 17,
           "count": 62,
           "notes": [
             "위치·거래 표본·단지 차이 검토 필요"
@@ -29892,12 +29892,12 @@
                 "cohort": "older",
                 "referenceEok": 1.205,
                 "lowEok": 0.86,
-                "highEok": 1.785,
+                "highEok": 1.77,
                 "saleEok": 3.0977,
                 "gapEok": -1.8927,
                 "gapPct": -157.1,
                 "complexCount": 14,
-                "transactionCount": 67,
+                "transactionCount": 66,
                 "latestDate": "2026-12-07",
                 "comparables": [
                   {
@@ -29955,15 +29955,6 @@
                     "buildYear": 1995
                   },
                   {
-                    "name": "가야",
-                    "legalDong": "조남동",
-                    "jibun": "171-2",
-                    "transactionCount": 2,
-                    "medianEok": 1.785,
-                    "latestDate": "2026-08-18",
-                    "buildYear": 1990
-                  },
-                  {
                     "name": "데코빌",
                     "legalDong": "하중동",
                     "jibun": "878-4",
@@ -29971,6 +29962,15 @@
                     "medianEok": 1.29,
                     "latestDate": "2026-07-25",
                     "buildYear": 2003
+                  },
+                  {
+                    "name": "연성쉐르빌",
+                    "legalDong": "장곡동",
+                    "jibun": "811-3",
+                    "transactionCount": 2,
+                    "medianEok": 1.165,
+                    "latestDate": "2026-10-26",
+                    "buildYear": 2002
                   }
                 ],
                 "note": "동일 시군구 내 유사 면적 거래군. 대상 단지의 실제 시세가 아닙니다."
@@ -30113,8 +30113,8 @@
                 "gapEok": -1.85,
                 "gapPct": -102.8,
                 "complexCount": 31,
-                "transactionCount": 201,
-                "latestDate": "2026-11-24",
+                "transactionCount": 202,
+                "latestDate": "2026-12-11",
                 "comparables": [
                   {
                     "name": "청솔아파트",
@@ -30156,9 +30156,9 @@
                     "name": "서능1차(101~103동)",
                     "legalDong": "매화동",
                     "jibun": "207",
-                    "transactionCount": 11,
-                    "medianEok": 1.09,
-                    "latestDate": "2026-10-19",
+                    "transactionCount": 12,
+                    "medianEok": 1.095,
+                    "latestDate": "2026-12-11",
                     "buildYear": 1991
                   },
                   {
@@ -30296,8 +30296,8 @@
                 "gapEok": -2.11,
                 "gapPct": -89.8,
                 "complexCount": 111,
-                "transactionCount": 1111,
-                "latestDate": "2026-12-15",
+                "transactionCount": 1110,
+                "latestDate": "2026-12-16",
                 "comparables": [
                   {
                     "name": "숲속마을",
@@ -30309,21 +30309,21 @@
                     "buildYear": 1999
                   },
                   {
+                    "name": "숲속마을",
+                    "legalDong": "장곡동",
+                    "jibun": "806",
+                    "transactionCount": 40,
+                    "medianEok": 2.5,
+                    "latestDate": "2026-12-16",
+                    "buildYear": 1999
+                  },
+                  {
                     "name": "연꽃마을대우삼호아파트",
                     "legalDong": "하상동",
                     "jibun": "368",
                     "transactionCount": 40,
                     "medianEok": 2.2,
                     "latestDate": "2026-12-04",
-                    "buildYear": 1999
-                  },
-                  {
-                    "name": "숲속마을",
-                    "legalDong": "장곡동",
-                    "jibun": "806",
-                    "transactionCount": 39,
-                    "medianEok": 2.5,
-                    "latestDate": "2026-12-07",
                     "buildYear": 1999
                   },
                   {
@@ -30557,7 +30557,7 @@
         },
         "candidateCount": 0,
         "evidenceCount": 8,
-        "transactionCount": 2180,
+        "transactionCount": 2179,
         "disclaimer": "거래군은 시군구 단위 탐색이며 입지·층·연식 차이를 완전히 반영하지 않습니다. 가격 차이는 예상 수익이 아닙니다."
       },
       "marketV49": {
@@ -30639,14 +30639,14 @@
                 "cohort": "old_21_plus",
                 "referenceEok": 1.205,
                 "medianEok": 1.205,
-                "upperQuartileEok": 1.7887,
+                "upperQuartileEok": 1.7775,
                 "minEok": 0.8,
                 "maxEok": 2.7,
                 "saleEok": 3.0977,
                 "gapEok": -1.8927,
                 "gapPct": -157.1,
                 "complexCount": 16,
-                "transactionCount": 90,
+                "transactionCount": 89,
                 "latestDate": "2026-12-07",
                 "comparables": [
                   {
@@ -30689,9 +30689,9 @@
                     "name": "가야",
                     "legalDong": "조남동",
                     "jibun": "171-2",
-                    "medianEok": 1.785,
-                    "count": 2,
-                    "latestDate": "2026-08-18",
+                    "medianEok": 1.77,
+                    "count": 1,
+                    "latestDate": "2026-04-24",
                     "buildYear": 1990
                   },
                   {
@@ -30926,8 +30926,8 @@
                 "gapEok": -1.875,
                 "gapPct": -105.6,
                 "complexCount": 33,
-                "transactionCount": 205,
-                "latestDate": "2026-11-24",
+                "transactionCount": 206,
+                "latestDate": "2026-12-11",
                 "comparables": [
                   {
                     "name": "동우",
@@ -31421,8 +31421,8 @@
                 "gapEok": -2.11,
                 "gapPct": -89.8,
                 "complexCount": 115,
-                "transactionCount": 1180,
-                "latestDate": "2026-12-15",
+                "transactionCount": 1179,
+                "latestDate": "2026-12-16",
                 "comparables": [
                   {
                     "name": "우남",
@@ -31785,7 +31785,7 @@
         "leadCount": 3,
         "comparisonCount": 10,
         "comparableTypes": 3,
-        "generatedAt": "2026-12-16",
+        "generatedAt": "2026-12-17",
         "note": "공식 매매 신고 거래 관측과 분양·입주권, 보도 가격을 구분한 사전 탐색 자료. 실제 현재 시세 및 수익 확정 아님."
       }
     },
@@ -31891,21 +31891,21 @@
           "202602",
           "202601"
         ],
-        "transactionCount": 5708,
+        "transactionCount": 5718,
         "candidateCount": 0,
         "candidateTransactions": [],
         "displayLimit": 80,
         "districtExplorationCount": 1820,
         "districtExplorationTransactions": [
           {
-            "apartment": "월곶동유호NPLUSVILLE",
-            "legalDong": "월곶동",
-            "exclusiveAreaSqm": 59.1825,
-            "dealAmountManwon": 12000,
-            "dealDate": "2026-12-15",
+            "apartment": "숲속마을",
+            "legalDong": "장곡동",
+            "exclusiveAreaSqm": 59.965,
+            "dealAmountManwon": 25500,
+            "dealDate": "2026-12-16",
             "floor": "10",
-            "buildYear": "2004",
-            "jibun": "1006-3",
+            "buildYear": "1999",
+            "jibun": "806",
             "matchingTypes": [
               "059.0000A",
               "059.0000B"
@@ -32374,7 +32374,7 @@
               "medianEok": 2.78,
               "minEok": 1.0,
               "maxEok": 6.35,
-              "latestDate": "2026-12-15"
+              "latestDate": "2026-12-16"
             },
             "evaluation": "review_only"
           },
@@ -32404,7 +32404,7 @@
               "medianEok": 2.78,
               "minEok": 1.0,
               "maxEok": 6.35,
-              "latestDate": "2026-12-15"
+              "latestDate": "2026-12-16"
             },
             "evaluation": "review_only"
           }
@@ -32550,22 +32550,6 @@
             "distanceVerified": false
           },
           {
-            "apartment": "월곶동유호NPLUSVILLE",
-            "areaSqm": 59.1825,
-            "priceEok": 1.2,
-            "dealDate": "2026-12-15",
-            "floor": "10",
-            "buildYear": "2004",
-            "legalDong": "월곶동",
-            "matchingTypes": [
-              "059.0000A",
-              "059.0000B"
-            ],
-            "category": "district_exploration",
-            "scope": "같은 시군구 · 유사 면적 (거리 미확인)",
-            "distanceVerified": false
-          },
-          {
             "apartment": "대우푸르지오3차",
             "areaSqm": 59.258,
             "priceEok": 3.65,
@@ -32596,6 +32580,22 @@
             "category": "district_exploration",
             "scope": "같은 시군구 · 유사 면적 (거리 미확인)",
             "distanceVerified": false
+          },
+          {
+            "apartment": "시흥배곧신도시이지더원1차더퍼스트",
+            "areaSqm": 59.3423,
+            "priceEok": 3.9,
+            "dealDate": "2026-12-13",
+            "floor": "7",
+            "buildYear": "2017",
+            "legalDong": "배곧동",
+            "matchingTypes": [
+              "059.0000A",
+              "059.0000B"
+            ],
+            "category": "district_exploration",
+            "scope": "같은 시군구 · 유사 면적 (거리 미확인)",
+            "distanceVerified": false
           }
         ],
         "source": "국토교통부 아파트 매매 실거래 신고",
@@ -32616,10 +32616,10 @@
         "stage": "stage1_discovery",
         "isSpecialSupply": false,
         "phase": "upcoming",
-        "daysToDeadline": 20,
+        "daysToDeadline": 19,
         "deadlineSoon": false,
         "startSoon": false,
-        "daysToStart": 5,
+        "daysToStart": 4,
         "priority": "ordinary_notice",
         "label": "일반 공고 포착",
         "eligibilityVerified": false,
@@ -32685,13 +32685,11 @@
           }
         },
         "note": "공고문 출처와 명시적 문구 기반 사전 판정. 최종 법적 적격 판정은 아님.",
-        "reason": "pdf_project_name_mismatch",
+        "reason": "official_pdf_not_discovered",
         "discovery": {
           "pagesChecked": 2,
-          "candidatesChecked": 1,
-          "failures": [
-            "pdf_project_name_mismatch"
-          ]
+          "candidatesChecked": 0,
+          "failures": []
         }
       },
       "reviewV20": {
@@ -33039,8 +33037,8 @@
                 "gapEok": -2.3165,
                 "gapPct": -98.6,
                 "complexCount": 111,
-                "transactionCount": 1111,
-                "latestDate": "2026-12-15",
+                "transactionCount": 1110,
+                "latestDate": "2026-12-16",
                 "comparables": [
                   {
                     "name": "숲속마을",
@@ -33052,21 +33050,21 @@
                     "buildYear": 1999
                   },
                   {
+                    "name": "숲속마을",
+                    "legalDong": "장곡동",
+                    "jibun": "806",
+                    "transactionCount": 40,
+                    "medianEok": 2.5,
+                    "latestDate": "2026-12-16",
+                    "buildYear": 1999
+                  },
+                  {
                     "name": "연꽃마을대우삼호아파트",
                     "legalDong": "하상동",
                     "jibun": "368",
                     "transactionCount": 40,
                     "medianEok": 2.2,
                     "latestDate": "2026-12-04",
-                    "buildYear": 1999
-                  },
-                  {
-                    "name": "숲속마을",
-                    "legalDong": "장곡동",
-                    "jibun": "806",
-                    "transactionCount": 39,
-                    "medianEok": 2.5,
-                    "latestDate": "2026-12-07",
                     "buildYear": 1999
                   },
                   {
@@ -33309,8 +33307,8 @@
                 "gapEok": -2.3548,
                 "gapPct": -100.2,
                 "complexCount": 111,
-                "transactionCount": 1111,
-                "latestDate": "2026-12-15",
+                "transactionCount": 1110,
+                "latestDate": "2026-12-16",
                 "comparables": [
                   {
                     "name": "숲속마을",
@@ -33322,21 +33320,21 @@
                     "buildYear": 1999
                   },
                   {
+                    "name": "숲속마을",
+                    "legalDong": "장곡동",
+                    "jibun": "806",
+                    "transactionCount": 40,
+                    "medianEok": 2.5,
+                    "latestDate": "2026-12-16",
+                    "buildYear": 1999
+                  },
+                  {
                     "name": "연꽃마을대우삼호아파트",
                     "legalDong": "하상동",
                     "jibun": "368",
                     "transactionCount": 40,
                     "medianEok": 2.2,
                     "latestDate": "2026-12-04",
-                    "buildYear": 1999
-                  },
-                  {
-                    "name": "숲속마을",
-                    "legalDong": "장곡동",
-                    "jibun": "806",
-                    "transactionCount": 39,
-                    "medianEok": 2.5,
-                    "latestDate": "2026-12-07",
                     "buildYear": 1999
                   },
                   {
@@ -33570,7 +33568,7 @@
         },
         "candidateCount": 0,
         "evidenceCount": 8,
-        "transactionCount": 3816,
+        "transactionCount": 3814,
         "disclaimer": "거래군은 시군구 단위 탐색이며 입지·층·연식 차이를 완전히 반영하지 않습니다. 가격 차이는 예상 수익이 아닙니다."
       },
       "marketV49": {
@@ -34151,8 +34149,8 @@
                 "gapEok": -2.3165,
                 "gapPct": -98.6,
                 "complexCount": 115,
-                "transactionCount": 1180,
-                "latestDate": "2026-12-15",
+                "transactionCount": 1179,
+                "latestDate": "2026-12-16",
                 "comparables": [
                   {
                     "name": "우남",
@@ -34632,8 +34630,8 @@
                 "gapEok": -2.3548,
                 "gapPct": -100.2,
                 "complexCount": 115,
-                "transactionCount": 1180,
-                "latestDate": "2026-12-15",
+                "transactionCount": 1179,
+                "latestDate": "2026-12-16",
                 "comparables": [
                   {
                     "name": "우남",
@@ -34977,7 +34975,7 @@
         "leadCount": 2,
         "comparisonCount": 10,
         "comparableTypes": 3,
-        "generatedAt": "2026-12-16",
+        "generatedAt": "2026-12-17",
         "note": "공식 매매 신고 거래 관측과 분양·입주권, 보도 가격을 구분한 사전 탐색 자료. 실제 현재 시세 및 수익 확정 아님."
       }
     }
